@@ -1,0 +1,44 @@
+CampusRoute01 网上参考照片
+
+路线位置
+本机模型与澳科大 2026 年考场平面图比对后，路线位于 E 座活动中心靠 N 座图书馆的一端，F 座宿舍在另一侧。E 座实景照片中的弧形窗带与模型一致。2021 模型和 2026 平面图只能给出大致位置，现地路缘和通行细节仍待核对。
+学校平面图 https://www.must.edu.mo/images/JAE/2026_exam_venue_info_MUST.pdf
+学校餐厅介绍 https://www.must.edu.mo/cn/facilities/restaurant
+
+Block-E-Recreational-Complex.jpg
+摄影 Yumeto，2025-10-26。文件未修改。
+https://commons.wikimedia.org/wiki/File:20251026_Complexo_Recreativo.jpg
+
+Block-F-Dormitory.jpg
+摄影 Yumeto，2025-11-10。文件未修改。
+https://commons.wikimedia.org/wiki/File:20251110_Dormit%C3%B3rio,_Bloco_F.jpg
+
+两张本机参考照片均为 CC BY-SA 4.0。
+https://creativecommons.org/licenses/by-sa/4.0/
+
+N 座照片可在线查看，同为 Yumeto 摄影，CC BY-SA 4.0。
+https://commons.wikimedia.org/wiki/File:20251026_Biblioteca_da_Universidade_de_Ci%C3%AAncia_e_Tecnologia_de_Macau.jpg
+
+公开步行视频线索。覆盖对应路口及素材授权仍待确认。
+https://www.youtube.com/watch?v=n1mnAcgnQm0
+
+2026-12-09 核对记录。作者说明使用 GoPro 10 于 2023 年 4 月拍摄。展开发布说明后未见开放许可。YouTube 要求登录才能播放，因此未核实是否连续覆盖 E 座靠 N 座的转角。
+
+Mapillary 连续校园街景
+摄影及上传者 joaocsampayo，拍摄于 2022-10-09，CC BY-SA 4.0。拍摄设备为 Apple iPhone 12 Pro。
+序列编号 6qesTPnM2m4hX1l3LzykZI。采用序列中按拍摄顺序连续的第 244–266 张（从 1 开始数），覆盖邻近 E 座和 N 座的转角，拍摄历时约 34 秒。
+转角参考图 https://www.mapillary.com/app/?pKey=2428707253946088
+人行横道参考图 https://www.mapillary.com/app/?pKey=463670115733038
+素材授权 https://help.mapillary.com/hc/en-us/articles/115001770409-CC-BY-SA-license-for-open-data
+单张来源链接使用 https://www.mapillary.com/app/?pKey= 后接照片文件名中的编号。Mapillary-2022-10-09.json 记录每张图的拍摄时间、位置及相机参数。Photos 目录保存 Mapillary 提供的 2048 × 1536 版本，下载后未改动。训练时使用 COLMAP 校正镜头畸变，并缩放至 1200 像素宽。
+以这一批街景生成的 3DGS、导出的渲染图及对照图，沿用 CC BY-SA 4.0，署名 joaocsampayo / Mapillary，处理包括镜头校正、3DGS 重建及必要的缩放或版面组合。
+
+本机验证（2026-12-09）
+运行目录 Reconstruction/Runs/CampusEBlockStreetView。COLMAP 将 23 张照片注册到同一个模型，得到 2,882 个稀疏三维点，平均重投影误差为 0.890 像素。此误差衡量照片之间的几何一致性。校园碰撞网格的对齐误差仍待测量。
+Brush 将 3 张照片留作评估。两次训练使用相同的留出图，编号 1098718621034071、194853059598740、787001559041990。3000 步的首轮平均 PSNR 为 16.27 dB，SSIM 为 0.501。5500 步的加密版分别为 17.80 dB 和 0.541。streetview-comparison.png 是两个留出视角的对照。
+CampusRoute01StreetView.unity 使用加密版 160,000 个高斯，在 Unity 2022.3.62f3c1、Direct3D 12 的 Game 视图中验证了固定相机渲染。立面和过街线的位置大致可辨，树冠、护栏和道路边缘仍有拖影。现有 CampusRoute01 场景提供第一人称路线和碰撞。下一项验收是将街景与该场景的共同地标对齐，然后从第一人称视角检查路缘、墙角及地面高度。
+
+公开照片重建的参考方法
+Photo Tourism 用网上收集的照片恢复相机位置并重建相互重叠的结构。https://phototour.cs.washington.edu/
+WildGaussians 针对无控制拍摄中的遮挡及外观变化。后续如需合并不同作者、不同时段的现成照片，可用它测试外观一致性。https://wild-gaussians.github.io/
+当某个立面只有一张照片时，可将可见面投影到已有几何，并用其他视角核对能否对齐。https://www2.eecs.berkeley.edu/Pubs/TechRpts/1996/5357.html

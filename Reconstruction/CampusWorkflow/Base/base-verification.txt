@@ -1,0 +1,7 @@
+Unity 2022.3.62f3c1
+Render bounds (-282.480, -3.473, -584.420) to (869.141, 48.604, 255.480)
+Collider bounds (-219.043, -1.000, -491.312) to (280.250, 48.604, 168.402)
+Placement position (1080.000, 0.000, -2240.000) rotation (0.0000, 1.0000, 0.0000, 0.0000) scale (1.000, 1.000, 1.000)
+599 renderers, 114 mesh colliders, 92 distinct bound textures.
+N ground probe at (-82.766, 0.000, 19.741) has no ground within five metres.
+N ground probe at (-18.531, 0.000, 1.431) has no ground within five metres.

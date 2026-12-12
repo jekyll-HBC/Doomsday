@@ -1,0 +1,32 @@
+{
+  "captures": [
+    {
+      "label": "B Entrance preview",
+      "assetId": "B-Entrance",
+      "plyPath": "Assets/StreamingAssets/CampusDec11/BEntrance.ply",
+      "position": { "x": -24.142448, "y": 1.653029, "z": 88.184498 },
+      "rotation": { "x": -0.092766, "y": -0.657070, "z": -0.073653, "w": 0.744466 },
+      "scale": 2.134686,
+      "walkingCenter": { "x": -24, "y": 1.25, "z": 88 },
+      "walkingSize": { "x": 30, "y": 4, "z": 20 },
+      "visualCenter": { "x": -37, "y": 11, "z": 91 },
+      "visualSize": { "x": 39, "y": 27, "z": 36 },
+      "facing": { "x": -0.95, "y": 0, "z": 0.31 },
+      "probe": { "x": -24.83, "y": 0, "z": 88.97 }
+    },
+    {
+      "label": "B Canopy preview",
+      "assetId": "B-Canopy",
+      "plyPath": "Reconstruction/MaterialReview/Validation/B-Canopy-Angle8/Brush1800/Export/scene.ply",
+      "position": { "x": -51.300604, "y": 1.456272, "z": 102.588610 },
+      "rotation": { "x": -0.109130, "y": -0.659450, "z": -0.092683, "w": 0.737988 },
+      "scale": 2.916544,
+      "walkingCenter": { "x": -51.5, "y": 1.25, "z": 103 },
+      "walkingSize": { "x": 35, "y": 4, "z": 24 },
+      "visualCenter": { "x": -59, "y": 10, "z": 106 },
+      "visualSize": { "x": 41, "y": 25, "z": 34 },
+      "facing": { "x": -0.87, "y": 0, "z": 0.49 },
+      "probe": { "x": -51.30, "y": 0, "z": 102.59 }
+    }
+  ]
+}

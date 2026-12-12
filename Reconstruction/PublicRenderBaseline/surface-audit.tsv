@@ -1,0 +1,64 @@
+Region	Source material	Triangles	Source map	Legacy tint	Baseline class
+0	___	24600	___	RGBA(0.682, 0.886, 0.722, 1.000)	Doomsday MUST/Matte Surface
+0	____	2155	____	RGBA(0.337, 0.482, 0.498, 1.000)	Doomsday MUST/Matte Surface
+0	_______cao_	213	_______cao_	RGBA(0.545, 0.678, 0.325, 1.000)	Doomsday MUST/Matte Surface
+0	___2	486	___2	RGBA(0.682, 0.886, 0.722, 1.000)	Doomsday MUST/Matte Surface
+0	_3	4		RGBA(0.000, 1.000, 1.000, 1.000)	Doomsday MUST/Matte Surface
+0	_Color_001_1	2792		RGBA(0.686, 0.710, 0.671, 1.000)	Doomsday MUST/Matte Surface
+0	_Color_006_2	359	_Color_006_2	RGBA(0.459, 0.459, 0.459, 1.000)	Doomsday MUST/Matte Surface
+0	_Metal_Seamed_1	54	_Metal_Seamed_1	RGBA(0.463, 0.467, 0.451, 1.000)	Doomsday MUST/Matte Surface
+0	Cladding_Stucco_White	82	Cladding_Stucco_White	RGBA(0.784, 0.784, 0.784, 1.000)	Doomsday MUST/Matte Surface
+0	Color_003	33	Color_003	RGBA(0.698, 0.643, 0.643, 1.000)	Doomsday MUST/Matte Surface
+0	Color_A07	493		RGBA(0.627, 0.627, 0.627, 1.000)	Doomsday MUST/Matte Surface
+0	Color_D15	28		RGBA(0.600, 0.569, 0.478, 1.000)	Doomsday MUST/Matte Surface
+0	Color_E15	154		RGBA(0.600, 0.600, 0.478, 1.000)	Doomsday MUST/Matte Surface
+0	Color_G19	681		RGBA(0.361, 0.467, 0.463, 1.000)	Doomsday MUST/Matte Surface
+0	Color_H05	5		RGBA(0.627, 0.792, 0.910, 1.000)	Standard (Specular setup)
+0	FrontColor	1415		RGBA(1.000, 1.000, 1.000, 1.000)	Doomsday MUST/Matte Surface
+0	M_0133_Gray	2295		RGBA(0.502, 0.502, 0.502, 1.000)	Doomsday MUST/Matte Surface
+0	Metal_Seamed	22	Metal_Seamed	RGBA(0.463, 0.467, 0.451, 1.000)	Doomsday MUST/Matte Surface
+0	NConnectedCrosswalk	20		RGBA(0.700, 0.710, 0.680, 1.000)	Doomsday MUST/Matte Surface
+0	PavementUnderlay	636		RGBA(0.410, 0.420, 0.420, 1.000)	Doomsday MUST/Matte Surface
+1	___	35365	___	RGBA(0.682, 0.886, 0.722, 1.000)	Doomsday MUST/Matte Surface
+1	____	1330	____	RGBA(0.337, 0.482, 0.498, 1.000)	Doomsday MUST/Matte Surface
+1	_______cao_	137	_______cao_	RGBA(0.545, 0.678, 0.325, 1.000)	Doomsday MUST/Matte Surface
+1	_Color_001_1	159		RGBA(0.686, 0.710, 0.671, 1.000)	Doomsday MUST/Matte Surface
+1	_Color_006_2	301	_Color_006_2	RGBA(0.459, 0.459, 0.459, 1.000)	Doomsday MUST/Matte Surface
+1	_Metal_Seamed_1	34	_Metal_Seamed_1	RGBA(0.463, 0.467, 0.451, 1.000)	Doomsday MUST/Matte Surface
+1	b999a9014c086e06e6a22e5d02087bf40ad1cb9a	2	b999a9014c086e06e6a22e5d02087bf40ad1cb9a	RGBA(0.502, 0.502, 0.502, 1.000)	Doomsday MUST/Matte Surface
+1	Color_A07	316		RGBA(0.627, 0.627, 0.627, 1.000)	Doomsday MUST/Matte Surface
+1	FrontColor	105		RGBA(1.000, 1.000, 1.000, 1.000)	Doomsday MUST/Matte Surface
+1	logo	2	logo	RGBA(0.502, 0.502, 0.502, 1.000)	Doomsday MUST/Matte Surface
+1	M_0131_Silver	48		RGBA(0.753, 0.753, 0.753, 1.000)	Doomsday MUST/Matte Surface
+1	M_0133_Gray	160		RGBA(0.502, 0.502, 0.502, 1.000)	Doomsday MUST/Matte Surface
+1	PavementUnderlay	300		RGBA(0.410, 0.420, 0.420, 1.000)	Doomsday MUST/Matte Surface
+2	___	650	___	RGBA(0.682, 0.886, 0.722, 1.000)	Doomsday MUST/Matte Surface
+2	____	12	____	RGBA(0.337, 0.482, 0.498, 1.000)	Doomsday MUST/Matte Surface
+2	_______cao_	163	_______cao_	RGBA(0.545, 0.678, 0.325, 1.000)	Doomsday MUST/Matte Surface
+2	_3	4		RGBA(0.000, 1.000, 1.000, 1.000)	Doomsday MUST/Matte Surface
+2	_Color_001_1	2507		RGBA(0.686, 0.710, 0.671, 1.000)	Doomsday MUST/Matte Surface
+2	_Color_006_2	671	_Color_006_2	RGBA(0.459, 0.459, 0.459, 1.000)	Doomsday MUST/Matte Surface
+2	_Color_G10_1	13	_Color_G10_1	RGBA(0.545, 0.678, 0.325, 1.000)	Doomsday MUST/Matte Surface
+2	_Color_G15_1	304		RGBA(0.678, 0.757, 0.698, 1.000)	Doomsday MUST/Matte Surface
+2	Cladding_Stucco_White	349	Cladding_Stucco_White	RGBA(0.784, 0.784, 0.784, 1.000)	Doomsday MUST/Matte Surface
+2	Color_003	368	Color_003	RGBA(0.698, 0.643, 0.643, 1.000)	Doomsday MUST/Matte Surface
+2	Color_004	120		RGBA(0.447, 0.404, 0.404, 1.000)	Doomsday MUST/Matte Surface
+2	Color_005	2194		RGBA(0.447, 0.447, 0.447, 1.000)	Doomsday MUST/Matte Surface
+2	Color_006	164		RGBA(0.290, 0.467, 0.447, 1.000)	Standard (Specular setup)
+2	Color_A05	9		RGBA(0.671, 0.820, 0.800, 1.000)	Doomsday MUST/Matte Surface
+2	Color_A07	1627		RGBA(0.627, 0.627, 0.627, 1.000)	Doomsday MUST/Matte Surface
+2	Color_A19	8		RGBA(0.400, 0.239, 0.239, 1.000)	Doomsday MUST/Matte Surface
+2	Color_B01	2418		RGBA(1.000, 0.247, 0.000, 1.000)	Doomsday MUST/Matte Surface
+2	Color_B20	38		RGBA(0.639, 0.604, 0.588, 1.000)	Doomsday MUST/Matte Surface
+2	Color_C09	710		RGBA(0.800, 0.773, 0.737, 1.000)	Doomsday MUST/Matte Surface
+2	Color_C10	1014		RGBA(0.800, 0.718, 0.639, 1.000)	Doomsday MUST/Matte Surface
+2	Color_C20	990		RGBA(0.608, 0.541, 0.482, 1.000)	Doomsday MUST/Matte Surface
+2	Color_G15	60		RGBA(0.569, 0.737, 0.722, 1.000)	Doomsday MUST/Matte Surface
+2	Color_H05	51		RGBA(0.627, 0.792, 0.910, 1.000)	Standard (Specular setup)
+2	Color_H15	74		RGBA(0.267, 0.286, 0.282, 1.000)	Doomsday MUST/Matte Surface
+2	Concrete_Gray	5224	Concrete_Gray	RGBA(0.655, 0.655, 0.655, 1.000)	Doomsday MUST/Matte Surface
+2	FrontColor	41		RGBA(1.000, 1.000, 1.000, 1.000)	Doomsday MUST/Matte Surface
+2	M_0133_Gray	1542		RGBA(0.502, 0.502, 0.502, 1.000)	Doomsday MUST/Matte Surface
+2	M_0136_Charcoal	184		RGBA(0.137, 0.137, 0.137, 1.000)	Doomsday MUST/Matte Surface
+2	PavementUnderlay	1654		RGBA(0.410, 0.420, 0.420, 1.000)	Doomsday MUST/Matte Surface
+2	Wood_Lumber_ButtJoined	828	Wood_Lumber_ButtJoined	RGBA(0.643, 0.596, 0.439, 1.000)	Doomsday MUST/Matte Surface

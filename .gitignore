@@ -1,0 +1,73 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unity 生成
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# 编辑器
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# 重建流水线：只留脚本和说明，中间产物不进
+/Reconstruction/Runs/
+/Reconstruction/Downloads/
+/Reconstruction/Tools/
+/Reconstruction/Samples/
+/Reconstruction/Backups/
+
+/Reconstruction/MaterialReview/**
+!/Reconstruction/MaterialReview/
+!/Reconstruction/MaterialReview/*.md
+!/Reconstruction/MaterialReview/**/*.md
+
+/Reconstruction/AlignmentReview/**
+!/Reconstruction/AlignmentReview/
+!/Reconstruction/AlignmentReview/*.md
+
+/Reconstruction/**/Logs/
+
+# 大文件（证据用视频 / 原片）
+*.mp4
+*.mov
+*.MP4
+*.zip
+
+# 本机临时
+*.log
+Thumbs.db
+desktop.ini
+
+# 历史版本与大体积测试资产：本地保留，不进仓库
+/Assets/CampusPreview/
+/Assets/PublicRenderBaseline/TestAssets/

@@ -1,0 +1,738 @@
+[
+  {
+    "id": "130636459743315",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56604773603,
+        22.152117683022
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56607268071,
+        22.152111283402
+      ]
+    },
+    "compass_angle": 100.51229858398,
+    "computed_compass_angle": 120.4119066278,
+    "captured_at": 1665293641300,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "777057556915570",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56608302218,
+        22.152094279946
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56609814521,
+        22.152095912921
+      ]
+    },
+    "compass_angle": 110.26484680176,
+    "computed_compass_angle": 116.66716816397,
+    "captured_at": 1665293643544,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "379289260967466",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56611573258,
+        22.152067145949
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56613163065,
+        22.152076465671
+      ]
+    },
+    "compass_angle": 97.074966430664,
+    "computed_compass_angle": 101.07531174052,
+    "captured_at": 1665293646541,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "1118171205472548",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56612898207,
+        22.152059606611
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.566150689,
+        22.152066544065
+      ]
+    },
+    "compass_angle": 88.324020385742,
+    "computed_compass_angle": 81.049893407153,
+    "captured_at": 1665293648273,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "1127826134503841",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56617049571,
+        22.152040747443
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5661764473,
+        22.152054207943
+      ]
+    },
+    "compass_angle": 62.069061279297,
+    "computed_compass_angle": 68.105837128156,
+    "captured_at": 1665293650543,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "139612128781918",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56617049571,
+        22.152040747443
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5661854637,
+        22.152050222213
+      ]
+    },
+    "compass_angle": 62.069061279297,
+    "computed_compass_angle": 63.179900027343,
+    "captured_at": 1665293651350,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "198253315909453",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56619780669,
+        22.152031331359
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56619898398,
+        22.152043296109
+      ]
+    },
+    "compass_angle": 55.678665161133,
+    "computed_compass_angle": 61.186606252054,
+    "captured_at": 1665293652545,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "806946700348853",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5662123483,
+        22.152025799418
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56621203476,
+        22.152037384359
+      ]
+    },
+    "compass_angle": 50.657836914062,
+    "computed_compass_angle": 50.178308144936,
+    "captured_at": 1665293653753,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "2428707253946088",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56623828685,
+        22.1520167927
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56623286186,
+        22.152030848447
+      ]
+    },
+    "compass_angle": 47.263977050781,
+    "computed_compass_angle": 51.945419603824,
+    "captured_at": 1665293655547,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "430760189177289",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56625179626,
+        22.152012755096
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56625237982,
+        22.152021979618
+      ]
+    },
+    "compass_angle": 50.175704956055,
+    "computed_compass_angle": 64.309784360454,
+    "captured_at": 1665293657267,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "871754384191573",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56628159174,
+        22.151999845161
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56626983777,
+        22.152012385365
+      ]
+    },
+    "compass_angle": 75.650146484375,
+    "computed_compass_angle": 77.919852170728,
+    "captured_at": 1665293658851,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "1556387284790502",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56629397534,
+        22.151993531341
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56627659917,
+        22.152008558626
+      ]
+    },
+    "compass_angle": 79.755859375,
+    "computed_compass_angle": 78.876381689753,
+    "captured_at": 1665293659520,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "763096214787683",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56631714955,
+        22.15197709634
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56629854825,
+        22.151995754659
+      ]
+    },
+    "compass_angle": 82.276931762695,
+    "computed_compass_angle": 84.517681120083,
+    "captured_at": 1665293661554,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "131386723000055",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56632945897,
+        22.151969627109
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5663108226,
+        22.151987013614
+      ]
+    },
+    "compass_angle": 88.378662109375,
+    "computed_compass_angle": 99.872424325923,
+    "captured_at": 1665293662691,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "194853059598740",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56634259486,
+        22.151962810086
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56632015111,
+        22.151979729276
+      ]
+    },
+    "compass_angle": 102.70429992676,
+    "computed_compass_angle": 109.64614372333,
+    "captured_at": 1665293663552,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "1098718621034071",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56635553644,
+        22.151953703965
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5663365934,
+        22.151962839304
+      ]
+    },
+    "compass_angle": 109.1397857666,
+    "computed_compass_angle": 126.45597481078,
+    "captured_at": 1665293665328,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "1660908781004329",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56638886319,
+        22.151924996781
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56635802931,
+        22.151942909956
+      ]
+    },
+    "compass_angle": 123.71751403809,
+    "computed_compass_angle": 128.86185640476,
+    "captured_at": 1665293667625,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "463670115733038",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56638886319,
+        22.151924996781
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56636405847,
+        22.151936285343
+      ]
+    },
+    "compass_angle": 123.71751403809,
+    "computed_compass_angle": 148.25570075235,
+    "captured_at": 1665293668286,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "653731466174155",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5663990767,
+        22.151915231985
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56637003055,
+        22.151929545555
+      ]
+    },
+    "compass_angle": 146.49221801758,
+    "computed_compass_angle": 167.74518614421,
+    "captured_at": 1665293668984,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "3374732062851775",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56641509734,
+        22.151899906958
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56638315385,
+        22.151915840558
+      ]
+    },
+    "compass_angle": 170.45956420898,
+    "computed_compass_angle": 171.14968246559,
+    "captured_at": 1665293670545,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "162341493108508",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56641509734,
+        22.151899906958
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56638875385,
+        22.151908836019
+      ]
+    },
+    "compass_angle": 170.45956420898,
+    "computed_compass_angle": 181.24555796677,
+    "captured_at": 1665293671284,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "787001559041990",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5664453575,
+        22.151866918681
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56640415697,
+        22.151885263468
+      ]
+    },
+    "compass_angle": 178.10665893555,
+    "computed_compass_angle": 179.06595145597,
+    "captured_at": 1665293673540,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  },
+  {
+    "id": "118246457700396",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56646192434,
+        22.151844350626
+      ]
+    },
+    "computed_geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.56641545164,
+        22.151865086316
+      ]
+    },
+    "compass_angle": 169.28494262695,
+    "computed_compass_angle": 172.65155144211,
+    "captured_at": 1665293675487,
+    "creator": {
+      "username": "joaocsampayo",
+      "id": "106107788293962"
+    },
+    "camera_type": "perspective",
+    "camera_parameters": [
+      0.40344357562074,
+      -0.0016889832558841,
+      -0.00025532023363664
+    ],
+    "width": 4032,
+    "height": 3024
+  }
+]

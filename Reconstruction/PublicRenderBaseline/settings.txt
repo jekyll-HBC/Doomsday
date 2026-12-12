@@ -1,0 +1,6 @@
+2022.3.62f3c1 | Direct3D12 | NVIDIA GeForce RTX 4060 Laptop GPU | Linear | Built-in = True
+63 renderers | 98777 triangles | 14 independently imported baseline source maps
+N-Road: position=(-51.5515, 1.2740, -1.1642); rotation=(-0.03337, 0.85423, 0.06138, 0.51518); fov=58.00; lens shift=(0.0000, 0.0000); clipping=0.08–150.00
+B-Covered: position=(-58.0000, 1.6500, 94.0000); rotation=(-0.01611, -0.88647, -0.03096, 0.46147); fov=58.00; lens shift=(0.0000, 0.0000); clipping=0.08–150.00
+Rocket-Glass: position=(31.0000, 1.6500, -62.0000); rotation=(0.05497, 0.81538, 0.07851, -0.57094); fov=58.00; lens shift=(0.0000, 0.0000); clipping=0.08–150.00
+1280x720, ARGB32 sRGB, HDR/MSAA off, exposure fixed (no post-processing), Forward.

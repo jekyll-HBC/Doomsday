@@ -1,0 +1,4 @@
+Unity 2022.3.62f3c1
+599 renderers, 3517115 triangles, 92 source textures.
+145177 floor triangles and 76990 barrier triangles from source in 245 collision meshes.
+15 renderer material slots use source texture alpha.

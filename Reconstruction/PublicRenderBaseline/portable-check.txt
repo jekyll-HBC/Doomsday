@@ -1,0 +1,6 @@
+2022.3.62f3c1, Direct3D12, NVIDIA GeForce RTX 4060 Laptop GPU. Built-in + Linear.
+One standalone scene, 3 cameras, 63 A/B bindings, 5 supported material templates.
+Zero project-owned scene dependencies outside the delivery folder and zero missing components.
+Six PNGs captured by reopening the delivered scene in a clean project.
+CaptureVisualOwner suppressed both test renderers and restored their distinct original states.
+Transparent template render queue, blend keyword, and depth-write configuration verified.

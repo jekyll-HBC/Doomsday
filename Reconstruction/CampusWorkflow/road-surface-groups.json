@@ -1,0 +1,16 @@
+{
+  "source": "D:/DoomsdayMUST/CampusExport-2026-12-10/CampusModel/Campus_All.obj",
+  "groups": {
+    "Mesh21855": "Road surface underneath the N exterior endpoint, material Color_A07, Y approximately 0",
+    "Mesh7869": "Continuous roadway approaching B, material _Color_006_2, Y approximately 0",
+    "Mesh21856": "Modelled plaza paving at the rocket approach, mostly flat at Y approximately 0",
+    "Mesh21862": "Walkway surfaces raised approximately 0.2 m along plaza approaches",
+    "Mesh21845": "Gently sloped and flat campus edge paving toward J/R, Y between 0 and 0.2",
+    "Mesh7925": "Low road surfaces on the extended J/R candidate",
+    "Mesh7920": "Road lane on the extended J/R candidate",
+    "Mesh22220": "Ground-level paved connection along J/R candidate",
+    "Mesh7900": "Road lane approach toward J/R",
+    "Mesh7902": "Road lane approach toward J/R",
+    "Mesh103972": "Short ground-level road continuation toward J/R"
+  }
+}

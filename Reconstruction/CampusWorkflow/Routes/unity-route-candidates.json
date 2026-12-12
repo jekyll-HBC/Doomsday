@@ -1,0 +1,670 @@
+{
+  "coordinateContract": "Unity X=SketchUp X+1080; Y=SketchUp Z; Z=SketchUp Y-2240; all in meters",
+  "rasterNotes": "Top-down raster uses visible OBJ faces; low/overhead filtering and footprint clearance are planning evidence. Test actual CharacterController, Unity wall collisions, ground and route endpoints before changing status.",
+  "geography": {
+    "role": "Approximate landmark identification only",
+    "sampleStableMatchCount": 23,
+    "medianFitMeters": 0.017009658614583152,
+    "maxFitMeters": 0.03440489377444073,
+    "matrixXZToEastNorth": [
+      [
+        0.005501899936525271,
+        1.0341217248071233
+      ],
+      [
+        -1.034121724807123,
+        0.005501899936525615
+      ]
+    ],
+    "offsetEastNorthM": [
+      -70.90107621932414,
+      45.04051882276237
+    ],
+    "geographicOriginLonLat": [
+      113.567,
+      22.15188
+    ],
+    "degreeToMeters": [
+      102987.36094839507,
+      110740.0
+    ],
+    "heading": "+X roughly geographic north; -Z roughly geographic east",
+    "anchors": {
+      "N library building center": {
+        "latitude": 22.15188,
+        "longitude": 113.567,
+        "source": "https://mapcarta.com/W192096008",
+        "projectedXZ": [
+          -43.19,
+          -68.79
+        ]
+      },
+      "I athletics field center": {
+        "latitude": 22.15244,
+        "longitude": 113.56821,
+        "source": "https://mapcarta.com/W244820723",
+        "projectedXZ": [
+          17.42,
+          -188.97
+        ]
+      },
+      "J gym center": {
+        "latitude": 22.15269,
+        "longitude": 113.56985,
+        "source": "https://mapcarta.com/es/W192096037",
+        "projectedXZ": [
+          45.06,
+          -352.15
+        ]
+      },
+      "TIS site center": {
+        "latitude": 22.15113,
+        "longitude": 113.56923,
+        "source": "https://mapcarta.com/W245055151",
+        "projectedXZ": [
+          -122.32,
+          -291.3
+        ]
+      },
+      "L dormitory photo station": {
+        "latitude": 22.150885,
+        "longitude": 113.567291,
+        "source": "https://commons.wikimedia.org/wiki/File:20251110_Dormit%C3%B3rio,_Bloco_L.jpg",
+        "projectedXZ": [
+          -149.58,
+          -98.34
+        ]
+      },
+      "rocket plaza photo station": {
+        "latitude": 22.152576,
+        "longitude": 113.56694,
+        "source": "https://commons.wikimedia.org/wiki/File:20260806_Long_March_5_rocket_miniature_replica_in_the_Macau_University_of_Science_and_Technology.jpg",
+        "projectedXZ": [
+          31.31,
+          -62.42
+        ]
+      }
+    }
+  },
+  "routes": [
+    {
+      "id": "n-to-b",
+      "label": "N exterior to B emblem-wall road",
+      "useNavigation": true,
+      "evidence": "Dec11NConnectedWalk anchors the start. Campus_All.obj exterior roads and the B emblem facade control corners (-49.94,88.21), (-62.32,95.17) anchor the approach. The endpoint is on the campus road outside the B steps.",
+      "status": "obj-surface-candidate",
+      "scope": "connected-outdoor",
+      "requestedGoal": {
+        "x": -47.2,
+        "y": 0,
+        "z": 94.0
+      },
+      "waypoints": [
+        {
+          "x": -18.531,
+          "y": 0,
+          "z": 1.431
+        },
+        {
+          "x": -22,
+          "y": 0,
+          "z": 5.2
+        },
+        {
+          "x": -22,
+          "y": 0,
+          "z": 21.2
+        },
+        {
+          "x": -4.4,
+          "y": 0,
+          "z": 54.8
+        },
+        {
+          "x": -4.4,
+          "y": 0,
+          "z": 68
+        },
+        {
+          "x": -12.8,
+          "y": 0,
+          "z": 76.4
+        },
+        {
+          "x": -22.4,
+          "y": 0,
+          "z": 80
+        },
+        {
+          "x": -29.2,
+          "y": 0,
+          "z": 86.8
+        },
+        {
+          "x": -40.4,
+          "y": 0,
+          "z": 88.8
+        },
+        {
+          "x": -47.2,
+          "y": 0,
+          "z": 94
+        }
+      ],
+      "objRasterEvidence": {
+        "lengthMeters": 129.18,
+        "rasterSnapStartMeters": 0.0,
+        "rasterSnapEndMeters": 0.0,
+        "preferredRoadFraction": 1.0,
+        "minimumRasterClearanceMeters": 2.5,
+        "materialSamples": {
+          "Color_A07": 21,
+          "_Color_006_2": 199
+        }
+      }
+    },
+    {
+      "id": "n-to-rocket",
+      "label": "N exterior to Rocket plaza approach",
+      "useNavigation": true,
+      "evidence": "Macau Memory places the rocket at the library entrance. A separate geotagged 2026 rocket photo projects to (31,-62) near the OBJ plaza. The endpoint is a viewing approach, without asserting the rocket base position. Compare 0542 05:06.673 and 05:14.681.",
+      "status": "obj-surface-candidate",
+      "scope": "connected-outdoor",
+      "requestedGoal": {
+        "x": 31,
+        "y": 0,
+        "z": -62
+      },
+      "waypoints": [
+        {
+          "x": -18.531,
+          "y": 0.0,
+          "z": 1.431
+        },
+        {
+          "x": 6.0,
+          "y": 0.0,
+          "z": -24.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.0,
+          "z": -29.0
+        },
+        {
+          "x": 39.5,
+          "y": 0.0,
+          "z": -53.0
+        },
+        {
+          "x": 39.5,
+          "y": 0.0,
+          "z": -57.5
+        },
+        {
+          "x": 31.0,
+          "y": 0.0,
+          "z": -62.0
+        }
+      ],
+      "objRasterEvidence": {
+        "lengthMeters": 96.44,
+        "rasterSnapStartMeters": 0.0,
+        "rasterSnapEndMeters": 0.0,
+        "preferredRoadFraction": 0.903,
+        "minimumRasterClearanceMeters": 5.99,
+        "materialSamples": {
+          "Color_A07": 22,
+          "_Color_006_2": 109,
+          "Cladding_Stucco_White": 14
+        }
+      }
+    },
+    {
+      "id": "n-to-field-i",
+      "label": "N exterior to Block I athletics field perimeter",
+      "useNavigation": true,
+      "evidence": "Distinct oval OBJ track and its I block geographic center coincide. The endpoint is on its N-side exterior roadway. Gate, turnstile, grandstand and field interior require separate validation.",
+      "status": "obj-surface-candidate",
+      "scope": "connected-outdoor",
+      "requestedGoal": {
+        "x": -10,
+        "y": 0,
+        "z": -124
+      },
+      "waypoints": [
+        {
+          "x": -18.531,
+          "y": 0.0,
+          "z": 1.431
+        },
+        {
+          "x": 6.0,
+          "y": 0.0,
+          "z": -24.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.0,
+          "z": -29.0
+        },
+        {
+          "x": 42.0,
+          "y": 0.0,
+          "z": -54.0
+        },
+        {
+          "x": 46.5,
+          "y": 0.0,
+          "z": -61.0
+        },
+        {
+          "x": 44.5,
+          "y": 0.0,
+          "z": -68.0
+        },
+        {
+          "x": -10.0,
+          "y": 0.0,
+          "z": -124.0
+        }
+      ],
+      "objRasterEvidence": {
+        "lengthMeters": 179.76,
+        "rasterSnapStartMeters": 0.0,
+        "rasterSnapEndMeters": 0.0,
+        "preferredRoadFraction": 1.0,
+        "minimumRasterClearanceMeters": 5.99,
+        "materialSamples": {
+          "Color_A07": 10,
+          "_Color_006_2": 233,
+          "Color_003": 21
+        }
+      }
+    },
+    {
+      "id": "n-to-dorm-l",
+      "label": "N exterior to Block L dormitory approach",
+      "useNavigation": true,
+      "evidence": "L dormitory geotagged photograph projects near this roadway and the twin residential bars in the OBJ. Compare DJI 0003 00:54.671. The endpoint is an exterior approach near the photo station.",
+      "status": "obj-surface-candidate",
+      "scope": "connected-outdoor",
+      "requestedGoal": {
+        "x": -152,
+        "y": 0,
+        "z": -100
+      },
+      "waypoints": [
+        {
+          "x": -18.531,
+          "y": 0.0,
+          "z": 1.431
+        },
+        {
+          "x": -29.0,
+          "y": 0.0,
+          "z": 1.0
+        },
+        {
+          "x": -54.0,
+          "y": 0.0,
+          "z": -19.5
+        },
+        {
+          "x": -72.0,
+          "y": 0.0,
+          "z": -26.0
+        },
+        {
+          "x": -92.0,
+          "y": 0.0,
+          "z": -39.5
+        },
+        {
+          "x": -119.5,
+          "y": 0.0,
+          "z": -51.0
+        },
+        {
+          "x": -133.5,
+          "y": 0.0,
+          "z": -51.0
+        },
+        {
+          "x": -145.0,
+          "y": 0.0,
+          "z": -54.0
+        },
+        {
+          "x": -158.5,
+          "y": 0.0,
+          "z": -67.5
+        },
+        {
+          "x": -158.5,
+          "y": 0.0,
+          "z": -93.5
+        },
+        {
+          "x": -152.0,
+          "y": 0.0,
+          "z": -100.0
+        }
+      ],
+      "objRasterEvidence": {
+        "lengthMeters": 203.77,
+        "rasterSnapStartMeters": 0.0,
+        "rasterSnapEndMeters": 0.0,
+        "preferredRoadFraction": 1.0,
+        "minimumRasterClearanceMeters": 3.2,
+        "materialSamples": {
+          "Color_A07": 52,
+          "_Color_006_2": 294
+        }
+      }
+    },
+    {
+      "id": "n-to-tis",
+      "label": "N exterior to TIS public-side roadway",
+      "useNavigation": true,
+      "evidence": "TIS geolocation matches the long K/Q footprints beside the athletics field. The finish is a surveyed road in front of the building complex. Compare the exterior parking side at 0003 01:20.681 and 02:42.679.",
+      "status": "obj-surface-candidate",
+      "scope": "connected-outdoor",
+      "requestedGoal": {
+        "x": -82,
+        "y": 0,
+        "z": -245
+      },
+      "waypoints": [
+        {
+          "x": -18.531,
+          "y": 0.0,
+          "z": 1.431
+        },
+        {
+          "x": -29.0,
+          "y": 0.0,
+          "z": 1.0
+        },
+        {
+          "x": -42.0,
+          "y": 0.0,
+          "z": -11.5
+        },
+        {
+          "x": -55.0,
+          "y": 0.0,
+          "z": -20.0
+        },
+        {
+          "x": -72.0,
+          "y": 0.0,
+          "z": -26.0
+        },
+        {
+          "x": -108.0,
+          "y": 0.0,
+          "z": -50.0
+        },
+        {
+          "x": -117.5,
+          "y": 0.0,
+          "z": -59.5
+        },
+        {
+          "x": -117.5,
+          "y": 0.0,
+          "z": -66.5
+        },
+        {
+          "x": -107.0,
+          "y": 0.0,
+          "z": -87.5
+        },
+        {
+          "x": -91.5,
+          "y": 0.0,
+          "z": -132.0
+        },
+        {
+          "x": -91.5,
+          "y": 0.0,
+          "z": -232.0
+        },
+        {
+          "x": -82.0,
+          "y": 0.0,
+          "z": -245.0
+        }
+      ],
+      "objRasterEvidence": {
+        "lengthMeters": 324.47,
+        "rasterSnapStartMeters": 0.0,
+        "rasterSnapEndMeters": 0.0,
+        "preferredRoadFraction": 1.0,
+        "minimumRasterClearanceMeters": 5.99,
+        "materialSamples": {
+          "Color_A07": 26,
+          "_Color_006_2": 451,
+          "Color_003": 18,
+          "_Color_G10_1": 75
+        }
+      }
+    },
+    {
+      "id": "n-to-jr",
+      "label": "N exterior to J and R between-buildings approach",
+      "useNavigation": true,
+      "evidence": "The geographically located J gym roof and the neighboring R building frame the OBJ strip. At the target, compare 0540 05:44.010 and 0541 06:18.678. Steps, ramps and elevated walkway need separate probes.",
+      "status": "obj-surface-candidate",
+      "scope": "connected-outdoor",
+      "requestedGoal": {
+        "x": 82,
+        "y": 0,
+        "z": -342
+      },
+      "waypoints": [
+        {
+          "x": -18.531,
+          "y": 0.0,
+          "z": 1.431
+        },
+        {
+          "x": 6.0,
+          "y": 0.0,
+          "z": -24.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.0,
+          "z": -29.0
+        },
+        {
+          "x": 44.5,
+          "y": 0.0,
+          "z": -56.5
+        },
+        {
+          "x": 46.5,
+          "y": 0.0,
+          "z": -73.5
+        },
+        {
+          "x": 58.0,
+          "y": 0.15,
+          "z": -86.5
+        },
+        {
+          "x": 58.0,
+          "y": 0.0,
+          "z": -110.0
+        },
+        {
+          "x": 86.5,
+          "y": 0.0,
+          "z": -140.0
+        },
+        {
+          "x": 92.5,
+          "y": 0.0,
+          "z": -152.5
+        },
+        {
+          "x": 94.5,
+          "y": 0.0,
+          "z": -169.0
+        },
+        {
+          "x": 116.0,
+          "y": 0.0,
+          "z": -190.5
+        },
+        {
+          "x": 118.5,
+          "y": 0.0,
+          "z": -197.5
+        },
+        {
+          "x": 118.5,
+          "y": 0.0,
+          "z": -228.5
+        },
+        {
+          "x": 87.5,
+          "y": 0.0,
+          "z": -260.0
+        },
+        {
+          "x": 79.5,
+          "y": 0.0,
+          "z": -261.0
+        },
+        {
+          "x": 66.5,
+          "y": 0.0,
+          "z": -275.0
+        },
+        {
+          "x": 61.5,
+          "y": 0.0,
+          "z": -275.5
+        },
+        {
+          "x": 52.0,
+          "y": 0.0,
+          "z": -285.0
+        },
+        {
+          "x": 45.5,
+          "y": 0.0,
+          "z": -286.5
+        },
+        {
+          "x": 37.0,
+          "y": 0.0,
+          "z": -295.0
+        },
+        {
+          "x": 37.5,
+          "y": 0.0,
+          "z": -305.0
+        },
+        {
+          "x": 42.0,
+          "y": -0.001,
+          "z": -309.5
+        },
+        {
+          "x": 52.5,
+          "y": -0.001,
+          "z": -309.5
+        },
+        {
+          "x": 62.0,
+          "y": -0.051,
+          "z": -316.5
+        },
+        {
+          "x": 68.0,
+          "y": -0.051,
+          "z": -317.0
+        },
+        {
+          "x": 77.0,
+          "y": -0.001,
+          "z": -326.0
+        },
+        {
+          "x": 82.0,
+          "y": -0.001,
+          "z": -336.0
+        },
+        {
+          "x": 82.0,
+          "y": -0.051,
+          "z": -342.0
+        }
+      ],
+      "objRasterEvidence": {
+        "lengthMeters": 477.08,
+        "rasterSnapStartMeters": 0.0,
+        "rasterSnapEndMeters": 0.0,
+        "preferredRoadFraction": 0.866,
+        "minimumRasterClearanceMeters": 1.4,
+        "materialSamples": {
+          "Color_A07": 10,
+          "_Color_006_2": 355,
+          "Color_003": 57,
+          "_Color_G10_1": 245,
+          "_Color_004_21": 53,
+          "_Color_005_7": 46,
+          "Color_A03": 1,
+          "M_1221330633Aged_Soil_conditioner_copy": 3
+        }
+      }
+    },
+    {
+      "id": "rocket-to-outdoor-court-approach",
+      "label": "Rocket plaza to outdoor courts public-side approach",
+      "useNavigation": true,
+      "evidence": "Official sports facility guide locates outdoor basketball courts near G residence, and the OBJ shows the rectangular court groups north of the I field. The finish is an exterior roadside probe, independent of a specific photographed gate. Compare 0542 03:28.675.",
+      "status": "obj-surface-candidate",
+      "scope": "local-outdoor",
+      "requestedGoal": {
+        "x": 56,
+        "y": 0,
+        "z": -74
+      },
+      "waypoints": [
+        {
+          "x": 31,
+          "y": 0,
+          "z": -62
+        },
+        {
+          "x": 39.0,
+          "y": 0.0,
+          "z": -74.0
+        },
+        {
+          "x": 56.0,
+          "y": 0.0,
+          "z": -74.0
+        }
+      ],
+      "objRasterEvidence": {
+        "lengthMeters": 32.9,
+        "rasterSnapStartMeters": 0.0,
+        "rasterSnapEndMeters": 0.0,
+        "preferredRoadFraction": 0.869,
+        "minimumRasterClearanceMeters": 14.78,
+        "materialSamples": {
+          "Cladding_Stucco_White": 8,
+          "Color_A07": 13,
+          "_Color_006_2": 40
+        }
+      }
+    }
+  ],
+  "blocked": []
+}

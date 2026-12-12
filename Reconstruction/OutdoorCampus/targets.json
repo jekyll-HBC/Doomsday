@@ -1,0 +1,899 @@
+{
+  "targets": [
+    {
+      "id": "n-corridor",
+      "zone": "N",
+      "label": "N 座连廊与斑马线",
+      "point": {
+        "x": -18.5305,
+        "y": 0.0,
+        "z": 1.4313
+      },
+      "fieldEvidence": true,
+      "film": true,
+      "route": [
+        {
+          "x": -82.76557922363281,
+          "y": 0.0,
+          "z": 19.740825653076172
+        },
+        {
+          "x": -80.41121673583984,
+          "y": 0.0,
+          "z": 17.936206817626953
+        },
+        {
+          "x": -77.85668182373047,
+          "y": 0.0,
+          "z": 16.333606719970703
+        },
+        {
+          "x": -75.05379486083984,
+          "y": 0.0,
+          "z": 14.597723960876465
+        },
+        {
+          "x": -72.51872253417969,
+          "y": 0.0,
+          "z": 12.859713554382324
+        },
+        {
+          "x": -69.92727661132812,
+          "y": 0.0,
+          "z": 11.280549049377441
+        },
+        {
+          "x": -67.3207778930664,
+          "y": 0.0,
+          "z": 9.608899116516113
+        },
+        {
+          "x": -64.6924819946289,
+          "y": 0.0,
+          "z": 8.063899040222168
+        },
+        {
+          "x": -62.08157730102539,
+          "y": 0.0,
+          "z": 6.341114044189453
+        },
+        {
+          "x": -59.43949890136719,
+          "y": 0.0,
+          "z": 4.5826096534729
+        },
+        {
+          "x": -56.81560516357422,
+          "y": 0.0,
+          "z": 2.8991546630859375
+        },
+        {
+          "x": -51.55153274536133,
+          "y": 0.0,
+          "z": -1.1641640663146973
+        },
+        {
+          "x": -45.5,
+          "y": 0.0,
+          "z": -3.299999952316284
+        },
+        {
+          "x": -39.70000076293945,
+          "y": 0.0,
+          "z": -8.699999809265137
+        },
+        {
+          "x": -34.5,
+          "y": 0.0,
+          "z": -8.0
+        },
+        {
+          "x": -26.7130069732666,
+          "y": 0.0,
+          "z": -6.998232841491699
+        },
+        {
+          "x": -23.178966522216797,
+          "y": 0.0,
+          "z": -4.0534892082214355
+        },
+        {
+          "x": -18.530536651611328,
+          "y": 0.0,
+          "z": 1.4313291311264038
+        }
+      ]
+    },
+    {
+      "id": "rocket",
+      "zone": "PL",
+      "label": "火箭广场外侧",
+      "point": {
+        "x": 31.0,
+        "y": 0.0,
+        "z": -62.0
+      },
+      "fieldEvidence": true,
+      "film": true,
+      "route": [
+        {
+          "x": -18.5310001373291,
+          "y": 0.0,
+          "z": 1.430999994277954
+        },
+        {
+          "x": -18.5310001373291,
+          "y": 0.05000007152557373,
+          "z": 1.430999994277954
+        },
+        {
+          "x": 6.0,
+          "y": 0.11590155214071274,
+          "z": -24.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.11236733198165894,
+          "z": -29.0
+        },
+        {
+          "x": 39.5,
+          "y": 0.09734930098056793,
+          "z": -53.0
+        },
+        {
+          "x": 39.5,
+          "y": 0.08725817501544952,
+          "z": -57.5
+        },
+        {
+          "x": 31.0,
+          "y": 0.07506188750267029,
+          "z": -62.0
+        }
+      ]
+    },
+    {
+      "id": "courts-approach",
+      "zone": "CT",
+      "label": "室外球场西侧临路",
+      "point": {
+        "x": 56.0,
+        "y": 0.0,
+        "z": -74.0
+      },
+      "fieldEvidence": true,
+      "film": true,
+      "route": [
+        {
+          "x": 31.0,
+          "y": 0.0,
+          "z": -62.0
+        },
+        {
+          "x": 31.0,
+          "y": 0.07506188750267029,
+          "z": -62.0
+        },
+        {
+          "x": 39.0,
+          "y": 0.05299445614218712,
+          "z": -74.0
+        },
+        {
+          "x": 56.0,
+          "y": 0.05000007152557373,
+          "z": -74.0
+        }
+      ]
+    },
+    {
+      "id": "court-north",
+      "zone": "CT",
+      "label": "球场围栏北端岔路",
+      "point": {
+        "x": 57.0,
+        "y": 0.0,
+        "z": -42.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "court-north-lane",
+      "zone": "CT",
+      "label": "球场北端交叉口外侧绕行",
+      "point": {
+        "x": 72,
+        "y": 0.0,
+        "z": -32
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "court-south",
+      "zone": "CT",
+      "label": "球场围栏南端岔路",
+      "point": {
+        "x": 105.5,
+        "y": 0.01,
+        "z": -113.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "court-side-fence",
+      "zone": "CT",
+      "label": "球场外侧与楼间缘带",
+      "point": {
+        "x": 94,
+        "y": 0.099,
+        "z": -105
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "g-road-side",
+      "zone": "GH",
+      "label": "G/H 一带外侧路口",
+      "point": {
+        "x": 142.5,
+        "y": 0.0,
+        "z": -146.5
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "g-east-road",
+      "zone": "GH",
+      "label": "G/H 一带背侧通道",
+      "point": {
+        "x": 200.5,
+        "y": 0.15,
+        "z": -105.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "g-back-connection",
+      "zone": "GH",
+      "label": "外墙背侧与外围路接点",
+      "point": {
+        "x": 186.5,
+        "y": 0.0,
+        "z": -139.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "hospital-north",
+      "zone": "HE",
+      "label": "医院指示牌方向、外围路北接点",
+      "point": {
+        "x": 192.0,
+        "y": 0.3,
+        "z": -155.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "hospital-east",
+      "zone": "HE",
+      "label": "外围建筑东北侧弯道",
+      "point": {
+        "x": 268.0,
+        "y": 0.15,
+        "z": -207.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "hospital-turn",
+      "zone": "HE",
+      "label": "外围道路最东侧弯位",
+      "point": {
+        "x": 293.5,
+        "y": 0.0,
+        "z": -239.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "hospital-south",
+      "zone": "HE",
+      "label": "外围道路南侧回接点",
+      "point": {
+        "x": 261.5,
+        "y": 0,
+        "z": -282.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "east-lot",
+      "zone": "HE",
+      "label": "大型外部场地与林荫道交口",
+      "point": {
+        "x": 207.0,
+        "y": 0,
+        "z": -317.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "r-rear",
+      "zone": "JR",
+      "label": "R 座后侧路与东南转角",
+      "point": {
+        "x": 142,
+        "y": 0.0,
+        "z": -346
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "r-side-drive",
+      "zone": "JR",
+      "label": "R 座东侧后车道",
+      "point": {
+        "x": 151,
+        "y": -0.101,
+        "z": -306
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "jr-link",
+      "zone": "JR",
+      "label": "J/R 室外连通口",
+      "point": {
+        "x": 82.0,
+        "y": -0.051,
+        "z": -342.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "jr-plaza",
+      "zone": "JR",
+      "label": "J/R 楼间南端步行外口",
+      "point": {
+        "x": 98.5,
+        "y": -0.001,
+        "z": -367.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "j-south",
+      "zone": "JR",
+      "label": "J 座南侧路与外部道路接点",
+      "point": {
+        "x": 52.5,
+        "y": 0,
+        "z": -408.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "j-ramp",
+      "zone": "JR",
+      "label": "J 外梯与连廊一侧下方铺装",
+      "point": {
+        "x": 71,
+        "y": 0.35,
+        "z": -326
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "jr-ramp-approach",
+      "zone": "JR",
+      "label": "J/R 楼间外路与廊口分岔",
+      "point": {
+        "x": 66,
+        "y": -0.448,
+        "z": -308
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "stadium-stand",
+      "zone": "ST",
+      "label": "I 座看台东端外侧岔路",
+      "point": {
+        "x": 121.5,
+        "y": 0,
+        "z": -242.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "stadium-perimeter-west",
+      "zone": "ST",
+      "label": "I 座看台另一端外侧路",
+      "point": {
+        "x": -23.0,
+        "y": 0.0,
+        "z": -322.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "stand-access",
+      "zone": "ST",
+      "label": "I 座看台长边中段外路",
+      "point": {
+        "x": 36,
+        "y": 0.0,
+        "z": -286
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "south-junction",
+      "zone": "SW",
+      "label": "J 与南侧绿地之间主路岔口",
+      "point": {
+        "x": -12.5,
+        "y": 0.0,
+        "z": -348.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "south-long-building",
+      "zone": "SW",
+      "label": "南端长楼北侧道路",
+      "point": {
+        "x": -39.5,
+        "y": 0.15,
+        "z": -345.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "south-garden",
+      "zone": "SW",
+      "label": "南端花园入口旁岔路",
+      "point": {
+        "x": -94.0,
+        "y": 0,
+        "z": -380.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "south-courts",
+      "zone": "SW",
+      "label": "南端双球场外围路口",
+      "point": {
+        "x": -173.0,
+        "y": 0.0,
+        "z": -410.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "south-edge",
+      "zone": "SW",
+      "label": "绿地与南侧外围路转角",
+      "point": {
+        "x": -107.0,
+        "y": 0.0,
+        "z": -483.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "garden-east",
+      "zone": "SW",
+      "label": "花园东侧与 J 方向联系道路",
+      "point": {
+        "x": 18.0,
+        "y": 0.0,
+        "z": -426.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "tis-south",
+      "zone": "TI",
+      "label": "TIS 长楼南端路口",
+      "point": {
+        "x": -78.5,
+        "y": 0.0,
+        "z": -296.5
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "tis-road",
+      "zone": "TI",
+      "label": "TIS 原片停车侧外路",
+      "point": {
+        "x": -82.0,
+        "y": 0.0,
+        "z": -245.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "tis-west",
+      "zone": "TI",
+      "label": "TIS 建筑背侧道路转角",
+      "point": {
+        "x": -213.5,
+        "y": 0.0,
+        "z": -268.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "tis-north",
+      "zone": "TI",
+      "label": "TIS 与宿舍之间西侧岔口",
+      "point": {
+        "x": -154.0,
+        "y": 0.0,
+        "z": -180.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "dorm-south",
+      "zone": "LM",
+      "label": "L/M 宿舍排南端",
+      "point": {
+        "x": -107.0,
+        "y": 0.0,
+        "z": -168.5
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "dorm-courtyard",
+      "zone": "LM",
+      "label": "两排宿舍之间南侧岔路",
+      "point": {
+        "x": -148.5,
+        "y": 0.0,
+        "z": -149.5
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "dorm-l",
+      "zone": "LM",
+      "label": "L 座宿舍外路基准",
+      "point": {
+        "x": -152.0,
+        "y": 0.0,
+        "z": -100.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "dorm-entry",
+      "zone": "LM",
+      "label": "L/M 宿舍入口侧临路（原候选点）",
+      "point": {
+        "x": -128,
+        "y": 0.0,
+        "z": -97
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "dorm-entry-outside",
+      "zone": "LM",
+      "label": "L/M 宿舍门前外路",
+      "point": {
+        "x": -143,
+        "y": 0,
+        "z": -95
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "dorm-back",
+      "zone": "LM",
+      "label": "两排宿舍之间北侧岔路",
+      "point": {
+        "x": -157.5,
+        "y": 0.0,
+        "z": -68.5
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "dorm-north",
+      "zone": "LM",
+      "label": "宿舍与 N/O 方向接点",
+      "point": {
+        "x": -117.5,
+        "y": 0.0,
+        "z": -59.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "i-field",
+      "zone": "ST",
+      "label": "I 座运动场北侧外路",
+      "point": {
+        "x": -10.0,
+        "y": 0.0,
+        "z": -124.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "i-fork",
+      "zone": "ST",
+      "label": "运动场西端外圈岔路",
+      "point": {
+        "x": -106.0,
+        "y": 0.15,
+        "z": -187.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "plaza-west",
+      "zone": "PL",
+      "label": "广场西侧铺装与宿舍通道",
+      "point": {
+        "x": -77.0,
+        "y": 0.0,
+        "z": -130.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "plaza-glass",
+      "zone": "PL",
+      "label": "广场玻璃立面前室外平台",
+      "point": {
+        "x": -3.0,
+        "y": 0.0,
+        "z": -71.5
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "campus-center",
+      "zone": "N",
+      "label": "N/O 外路中间岔口",
+      "point": {
+        "x": -24,
+        "y": 0.0,
+        "z": -0.5
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "o-side",
+      "zone": "NO",
+      "label": "斜列两组建筑背侧通道",
+      "point": {
+        "x": 42.0,
+        "y": 0.15,
+        "z": 10.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "o-entry",
+      "zone": "NO",
+      "label": "斜列两组建筑外墙与支路接点",
+      "point": {
+        "x": -3.0,
+        "y": 0.0,
+        "z": 28.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "o-boundary",
+      "zone": "NO",
+      "label": "斜列建筑与外围步道入口",
+      "point": {
+        "x": 17.0,
+        "y": 0.0,
+        "z": 61.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "b-lower",
+      "zone": "AB",
+      "label": "B 校徽墙一侧台阶下口候选",
+      "point": {
+        "x": -44.0,
+        "y": 0.0,
+        "z": 81.5
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "b-road",
+      "zone": "AB",
+      "label": "B 座校徽墙前外路",
+      "point": {
+        "x": -47.2,
+        "y": 0.0,
+        "z": 94.0
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "b-entry",
+      "zone": "AB",
+      "label": "B 校徽楼台阶一侧门前铺装",
+      "point": {
+        "x": -48,
+        "y": 0.0,
+        "z": 86
+      },
+      "fieldEvidence": true,
+      "film": false
+    },
+    {
+      "id": "b-north-fork",
+      "zone": "AB",
+      "label": "A/B/C 建筑组上侧主路岔口",
+      "point": {
+        "x": -70.5,
+        "y": 0.0,
+        "z": 110.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "abc-west-court",
+      "zone": "AB",
+      "label": "A/B/C 另一侧入口与铺装",
+      "point": {
+        "x": -127.0,
+        "y": 0.0,
+        "z": 67.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "abc-west-edge",
+      "zone": "AB",
+      "label": "A/B/C 建筑外缘步道",
+      "point": {
+        "x": -138.5,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "d-edge",
+      "zone": "AB",
+      "label": "最西侧教学组团门前侧道",
+      "point": {
+        "x": -153,
+        "y": 0.0,
+        "z": 115
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "outer-adrive",
+      "zone": "BD",
+      "label": "西北端长组团外面接路",
+      "point": {
+        "x": -131.5,
+        "y": 0.0,
+        "z": 140.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "outer-upper-gate",
+      "zone": "BD",
+      "label": "西北边界道路出口候选",
+      "point": {
+        "x": -147.0,
+        "y": 0.0,
+        "z": 166.0
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "outer-other",
+      "zone": "BD",
+      "label": "西北端独立平台的另一端",
+      "point": {
+        "x": -54.5,
+        "y": 0.0,
+        "z": 114.5
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "outer-south-path",
+      "zone": "BD",
+      "label": "外缘长组团与校内路接点（原候选点）",
+      "point": {
+        "x": -80,
+        "y": 0,
+        "z": 124
+      },
+      "fieldEvidence": false,
+      "film": false
+    },
+    {
+      "id": "outer-south-path-outside",
+      "zone": "BD",
+      "label": "西北组团平台外侧接路",
+      "point": {
+        "x": -89,
+        "y": 0,
+        "z": 127
+      },
+      "fieldEvidence": false,
+      "film": false
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+Final player started and stayed active for 11 seconds. Direct3D11 and PhysX loaded.
+Executable last written: 2026-12-12T01:27:44

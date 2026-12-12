@@ -1,0 +1,65 @@
+{
+  "geoAnchors": {
+    "N library building center": { "latitude": 22.15188, "longitude": 113.567, "source": "https://mapcarta.com/W192096008" },
+    "I athletics field center": { "latitude": 22.15244, "longitude": 113.56821, "source": "https://mapcarta.com/W244820723" },
+    "J gym center": { "latitude": 22.15269, "longitude": 113.56985, "source": "https://mapcarta.com/es/W192096037" },
+    "TIS site center": { "latitude": 22.15113, "longitude": 113.56923, "source": "https://mapcarta.com/W245055151" },
+    "L dormitory photo station": { "latitude": 22.150885, "longitude": 113.567291, "source": "https://commons.wikimedia.org/wiki/File:20251110_Dormit%C3%B3rio,_Bloco_L.jpg" },
+    "rocket plaza photo station": { "latitude": 22.152576, "longitude": 113.566940, "source": "https://commons.wikimedia.org/wiki/File:20260806_Long_March_5_rocket_miniature_replica_in_the_Macau_University_of_Science_and_Technology.jpg" }
+  },
+  "targets": [
+    {
+      "id": "n-to-b",
+      "label": "N exterior to B emblem-wall road",
+      "mapLabel": "B facade road",
+      "goal": [-47.2, 0, 94.0],
+      "strict": true,
+      "waypoints": [[-18.531, 0, 1.431], [-22, 0, 5.2], [-22, 0, 21.2], [-4.4, 0, 54.8], [-4.4, 0, 68], [-12.8, 0, 76.4], [-22.4, 0, 80], [-29.2, 0, 86.8], [-40.4, 0, 88.8], [-47.2, 0, 94]],
+      "evidence": "Dec11NConnectedWalk anchors the start. Campus_All.obj exterior roads and the B emblem facade control corners (-49.94,88.21), (-62.32,95.17) anchor the approach. The endpoint is on the campus road outside the B steps."
+    },
+    {
+      "id": "n-to-rocket",
+      "label": "N exterior to Rocket plaza approach",
+      "mapLabel": "Rocket plaza approach",
+      "goal": [31, 0, -62],
+      "evidence": "Macau Memory places the rocket at the library entrance. A separate geotagged 2026 rocket photo projects to (31,-62) near the OBJ plaza. The endpoint is a viewing approach, without asserting the rocket base position. Compare 0542 05:06.673 and 05:14.681."
+    },
+    {
+      "id": "n-to-field-i",
+      "label": "N exterior to Block I athletics field perimeter",
+      "mapLabel": "I field perimeter",
+      "goal": [-10, 0, -124],
+      "evidence": "Distinct oval OBJ track and its I block geographic center coincide. The endpoint is on its N-side exterior roadway. Gate, turnstile, grandstand and field interior require separate validation."
+    },
+    {
+      "id": "n-to-dorm-l",
+      "label": "N exterior to Block L dormitory approach",
+      "mapLabel": "L dorm approach",
+      "goal": [-152, 0, -100],
+      "evidence": "L dormitory geotagged photograph projects near this roadway and the twin residential bars in the OBJ. Compare DJI 0003 00:54.671. The endpoint is an exterior approach near the photo station."
+    },
+    {
+      "id": "n-to-tis",
+      "label": "N exterior to TIS public-side roadway",
+      "mapLabel": "TIS exterior road",
+      "goal": [-82, 0, -245],
+      "evidence": "TIS geolocation matches the long K/Q footprints beside the athletics field. The finish is a surveyed road in front of the building complex. Compare the exterior parking side at 0003 01:20.681 and 02:42.679."
+    },
+    {
+      "id": "n-to-jr",
+      "label": "N exterior to J and R between-buildings approach",
+      "mapLabel": "J / R outdoor link",
+      "goal": [82, 0, -342],
+      "evidence": "The geographically located J gym roof and the neighboring R building frame the OBJ strip. At the target, compare 0540 05:44.010 and 0541 06:18.678. Steps, ramps and elevated walkway need separate probes."
+    },
+    {
+      "id": "rocket-to-outdoor-court-approach",
+      "label": "Rocket plaza to outdoor courts public-side approach",
+      "mapLabel": "Outdoor courts approach",
+      "scope": "local-outdoor",
+      "start": [31, 0, -62],
+      "goal": [56, 0, -74],
+      "evidence": "Official sports facility guide locates outdoor basketball courts near G residence, and the OBJ shows the rectangular court groups north of the I field. The finish is an exterior roadside probe, independent of a specific photographed gate. Compare 0542 03:28.675."
+    }
+  ]
+}

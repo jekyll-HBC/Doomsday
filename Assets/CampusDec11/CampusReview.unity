@@ -1,0 +1,604 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 9
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 12
+  m_GIWorkflowMode: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_FinalGather: 0
+    m_FinalGatherFiltering: 1
+    m_FinalGatherRayCount: 256
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 1
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 5
+    m_PVRFilteringGaussRadiusAO: 2
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &971015643
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 971015645}
+  - component: {fileID: 971015644}
+  m_Layer: 0
+  m_Name: Selected 3DGS
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &971015644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 971015643}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c12d929a7f62c48adbe9ff45c9a33ff0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_SourcePath: 
+  m_SplatScale: 1
+  m_OpacityScale: 1
+  m_SHOrder: 3
+--- !u!4 &971015645
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 971015643}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: -1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1098322598}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &981624097
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 981624098}
+  - component: {fileID: 981624099}
+  m_Layer: 0
+  m_Name: Gaussian rendering options
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &981624098
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 981624097}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1098322598}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &981624099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 981624097}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9344df23bed5464c9e1e40f77e03e0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Transparency: 0
+  m_TemporalFilter: 2
+  m_RenderMode: 0
+  m_PointDisplaySize: 3
+  m_SHOnly: 0
+--- !u!1 &1098322596
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1098322598}
+  - component: {fileID: 1098322597}
+  m_Layer: 0
+  m_Name: Campus review
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1098322597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1098322596}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75cf3739abff9224c8d961b3489122db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  backdrop: {fileID: 1134149061}
+  view: {fileID: 1992429330}
+  splats: {fileID: 971015644}
+  areas:
+  - name: "N \u5EA7\u8FDE\u5ECA"
+    source: "0001 \xB7 06:18\u201307:02"
+    splat: CampusDec11/NCorridor.ply
+    viewpoints:
+    - position: {x: -0.22341128, y: 0.6066668, z: -3.2990606}
+      rotation: {x: -0.011969107, y: 0.00102674, z: 0.0051756706, w: 0.99991447}
+      verticalFov: 49.39208
+      photograph: CampusDec11/ReviewFrames/NCorridor/view-1.jpg
+    - position: {x: 0.011394572, y: 0.094262786, z: -0.46659875}
+      rotation: {x: -0.006765368, y: -0.025978493, z: 0.00048300976, w: 0.9996395}
+      verticalFov: 49.39208
+      photograph: CampusDec11/ReviewFrames/NCorridor/view-2.jpg
+    - position: {x: 0.20105985, y: -0.4235903, z: 2.3469782}
+      rotation: {x: 0.014388463, y: -0.020513136, z: 0.003221114, w: 0.9996809}
+      verticalFov: 49.39208
+      photograph: CampusDec11/ReviewFrames/NCorridor/view-3.jpg
+    - position: {x: 0.37862226, y: -0.9594737, z: 5.2040086}
+      rotation: {x: 0.02425702, y: -0.02003203, z: 0.004114326, w: 0.9994966}
+      verticalFov: 49.39208
+      photograph: CampusDec11/ReviewFrames/NCorridor/view-4.jpg
+  - name: "B \u5EA7\u5165\u53E3"
+    source: "0001 \xB7 00:42\u201301:20"
+    splat: CampusDec11/BEntrance.ply
+    viewpoints:
+    - position: {x: -1.4511447, y: 0.9507872, z: -3.7476077}
+      rotation: {x: 0.0481641, y: 0.0009808423, z: 0.000732142, w: 0.99883866}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/BEntrance/view-1.jpg
+    - position: {x: 0.34529814, y: -0.22282527, z: 0.8524525}
+      rotation: {x: -0.00033671383, y: -0.0027556042, z: 0.0013957749, w: 0.9999952}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/BEntrance/view-2.jpg
+    - position: {x: 1.6057602, y: -0.9764546, z: 3.854301}
+      rotation: {x: -0.060231052, y: -0.0020820994, z: -0.00082040747, w: 0.998182}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/BEntrance/view-3.jpg
+    - position: {x: 2.17626, y: -1.3421898, z: 5.318899}
+      rotation: {x: -0.042102456, y: 0.0008381436, z: 0.00029404924, w: 0.9991129}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/BEntrance/view-4.jpg
+  - name: "N \u5EA7\u5916\u4FA7"
+    source: "0002 \xB7 00:22\u201301:10"
+    splat: CampusDec11/NExterior.ply
+    viewpoints:
+    - position: {x: -3.517164, y: 0.6201204, z: -2.6673362}
+      rotation: {x: -0.012080014, y: 0.4842975, z: 0.11832944, w: 0.86678034}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/NExterior/view-1.jpg
+    - position: {x: -0.72621006, y: 0.11917078, z: -0.6046306}
+      rotation: {x: -0.011849037, y: 0.49571267, z: 0.1213505, w: 0.8598853}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/NExterior/view-2.jpg
+    - position: {x: 2.0503254, y: -0.32530206, z: 1.4547551}
+      rotation: {x: -0.035281863, y: 0.50753623, z: 0.1409002, w: 0.8492994}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/NExterior/view-3.jpg
+    - position: {x: 4.9640946, y: -0.76180834, z: 3.408523}
+      rotation: {x: -0.05577505, y: 0.68237025, z: 0.20781969, w: 0.69862074}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/NExterior/view-4.jpg
+  - name: "J / R \u901A\u9053"
+    source: "0540 \xB7 04:50\u201305:32"
+    splat: CampusDec11/JRPassage.ply
+    viewpoints:
+    - position: {x: -0.7980911, y: -1.1742023, z: -3.9693274}
+      rotation: {x: -0.24220921, y: 0.2973346, z: 0.09479715, w: 0.91866225}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/JRPassage/view-1.jpg
+    - position: {x: 0.02166169, y: 0.0015298394, z: -0.09551441}
+      rotation: {x: -0.21632618, y: 0.111094184, z: 0.101788685, w: 0.96462435}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/JRPassage/view-2.jpg
+    - position: {x: 0.6236266, y: 1.0009284, z: 3.4658868}
+      rotation: {x: -0.213228, y: 0.46004498, z: 0.063904636, w: 0.8595398}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/JRPassage/view-3.jpg
+    - position: {x: 0.9623358, y: 1.6060762, z: 5.5905733}
+      rotation: {x: -0.20265546, y: 0.44925916, z: 0.06033818, w: 0.8680186}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/JRPassage/view-4.jpg
+  - name: "R \u5EA7\u9EC4\u8FB9\u53F0\u9636"
+    source: "0541 \xB7 06:28\u201306:47"
+    splat: CampusDec11/RSteps.ply
+    viewpoints:
+    - position: {x: -1.0161725, y: 0.9705577, z: -5.3655524}
+      rotation: {x: 0.20381553, y: 0.45072734, z: -0.02691382, w: 0.8686655}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/RSteps/view-1.jpg
+    - position: {x: -0.6328851, y: 0.2327535, z: -1.4633596}
+      rotation: {x: 0.0660741, y: -0.13675795, z: -0.01946578, w: 0.98820674}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/RSteps/view-2.jpg
+    - position: {x: 0.7146261, y: -0.41483766, z: 2.2066681}
+      rotation: {x: -0.27626342, y: 0.042902265, z: 0.019642849, w: 0.95992297}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/RSteps/view-3.jpg
+    - position: {x: 1.2049558, y: -1.0138361, z: 5.3784533}
+      rotation: {x: -0.051522523, y: 0.08082241, z: 0.015495584, w: 0.9952754}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/RSteps/view-4.jpg
+  - name: "\u706B\u7BAD\u5E7F\u573A"
+    source: "0006 \xB7 00:01\u201300:49  /  0542 \xB7 04:43\u201305:28"
+    splat: CampusDec11/RocketPlaza.ply
+    viewpoints:
+    - position: {x: 2.4777582, y: 2.2314534, z: -5.443318}
+      rotation: {x: 0.10056706, y: -0.077515036, z: -0.033020366, w: 0.9913564}
+      verticalFov: 53.062176
+      photograph: CampusDec11/ReviewFrames/RocketPlaza/view-1.jpg
+    - position: {x: -1.3637185, y: 0.33296716, z: -0.70977163}
+      rotation: {x: -0.038230654, y: 0.1892831, z: 0.08408093, w: 0.9775688}
+      verticalFov: 53.062176
+      photograph: CampusDec11/ReviewFrames/RocketPlaza/view-2.jpg
+    - position: {x: 1.187095, y: 0.82459414, z: -2.1271188}
+      rotation: {x: 0.0044333823, y: -0.06494145, z: -0.029145317, w: 0.9974535}
+      verticalFov: 53.062176
+      photograph: CampusDec11/ReviewFrames/RocketPlaza/view-3.jpg
+    - position: {x: 1.0771798, y: -0.6136778, z: 1.38797}
+      rotation: {x: 0.06891181, y: -0.05554515, z: -0.02763558, w: 0.99569184}
+      verticalFov: 53.062176
+      photograph: CampusDec11/ReviewFrames/RocketPlaza/view-4.jpg
+  - name: "TIS \u5916\u4FA7"
+    source: "0003 \xB7 01:21\u201302:07"
+    splat: CampusDec11/TISExterior.ply
+    viewpoints:
+    - position: {x: -0.94836366, y: 1.1436825, z: -3.902593}
+      rotation: {x: -0.01544984, y: 0.21113719, z: 0.067666404, w: 0.97498906}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/TISExterior/view-1.jpg
+    - position: {x: -0.3557612, y: 0.221331, z: -0.6343594}
+      rotation: {x: -0.025612717, y: 0.2364382, z: 0.07841122, w: 0.96813875}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/TISExterior/view-2.jpg
+    - position: {x: 0.53779566, y: -0.85085803, z: 2.7230318}
+      rotation: {x: -0.043700427, y: 0.25151807, z: 0.08540104, w: 0.9630865}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/TISExterior/view-3.jpg
+    - position: {x: 2.0728185, y: -1.2575784, z: 4.191853}
+      rotation: {x: -0.051527776, y: 0.35927233, z: 0.12570761, w: 0.92329085}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/TISExterior/view-4.jpg
+  - name: "\u7403\u573A\u56F4\u680F\u5916\u9053"
+    source: "0004 \xB7 01:08\u201301:52"
+    splat: CampusDec11/CourtPath.ply
+    viewpoints:
+    - position: {x: -1.0785366, y: 0.8111604, z: -4.0548954}
+      rotation: {x: -0.09248014, y: 0.13323419, z: 0.038501143, w: 0.986009}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/CourtPath/view-1.jpg
+    - position: {x: -0.01704177, y: 0.12194963, z: -0.49669653}
+      rotation: {x: 0.005751708, y: 0.022291165, z: 0.0043192166, w: 0.99972564}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/CourtPath/view-2.jpg
+    - position: {x: 0.6782344, y: -0.6726285, z: 3.2568407}
+      rotation: {x: 0.0050662076, y: 0.19251825, z: 0.040656958, w: 0.9804377}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/CourtPath/view-3.jpg
+    - position: {x: 1.1054386, y: -1.0152019, z: 4.8367543}
+      rotation: {x: 0.0049662404, y: 0.17744477, z: 0.039614823, w: 0.9833206}
+      verticalFov: 53.07916
+      photograph: CampusDec11/ReviewFrames/CourtPath/view-4.jpg
+--- !u!4 &1098322598
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1098322596}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1134149062}
+  - {fileID: 1992429331}
+  - {fileID: 971015645}
+  - {fileID: 981624098}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1134149060
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1134149062}
+  - component: {fileID: 1134149061}
+  m_Layer: 0
+  m_Name: Interface background
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!20 &1134149061
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1134149060}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.047058824, g: 0.07450981, b: 0.09411765, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: -10
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 0
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &1134149062
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1134149060}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1098322598}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1992429329
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1992429331}
+  - component: {fileID: 1992429330}
+  m_Layer: 0
+  m_Name: Recorded viewpoints
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!20 &1992429330
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1992429329}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.31764707, g: 0.39215687, b: 0.43529412, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.025
+  far clip plane: 512
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &1992429331
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1992429329}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1098322598}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1098322598}
