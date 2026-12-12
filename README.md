@@ -17,13 +17,16 @@
 | 操作 | 点画面锁定光标，WASD 移动，鼠标转向，R 回出生点，Esc 释放 |
 | 出生点 | N 座连廊（Unity 坐标 `-82.77, 0.05, 19.74`） |
 
-首次 clone 需要 **git-lfs**（`git lfs install`），否则 FBX 和 PLY 只是指针文件。
+首次 clone 需要 **git-lfs**（`git lfs install`），否则 FBX、PLY 和贴图都只是指针文件。
 
 ```powershell
+git lfs install
 git clone https://github.com/jekyll-HBC/Doomsday.git
 cd Doomsday
 git lfs pull
 ```
+
+仓库约 **570 MB**，其中约 560 MB 走 LFS。GitHub 免费 LFS 额度是 1 GB 存储 + 1 GB/月下行流量，**一次完整 clone 约消耗 570 MB 流量**，所以一个月内最多两个新人从头拉。组员已有本地工程副本的，直接 `git pull` 代码和文档即可，不要重复 `git lfs pull`。
 
 ---
 
@@ -39,7 +42,7 @@ Doomsday/
 │   ├── PublicRenderBaseline/ 三机位 A/B 材质对照（工具，不是内容）
 │   ├── CampusWorkflow/       第一轮全校走测（已被 OutdoorCampus 取代）
 │   ├── CampusRoute01/        12-08 的早期样例
-│   ├── CampusPreview/        12-08 的 8 区块预览
+│   ├── CampusPreview/        12-08 的 8 区块预览（本地保留，不进仓库）
 │   └── Editor/               各场景的构建与复验脚本
 ├── docs/                     ← 从这里开始看
 ├── Reconstruction/           重建流水线、证据、日志（大目录不进仓库）
