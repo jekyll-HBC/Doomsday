@@ -1,0 +1,38 @@
+A · 真实感光照试验   2026-12-13   第 5 组    修正天空 + 屏幕空间环境光遮蔽
+
+Unity 2022.3.62f3c1 | Built-in Forward | Direct3D11 | Linear | Play Mode
+Assets/OutdoorCampus/OutdoorCampus.unity，隔离副本运行，DRouteGround 铺装和坡道已加载。
+原始校园材质，未启用 ToonSurface、描边、调色、雾。主方向光角度 50° / −35°，颜色 (1, 0.97, 0.9)，强度 0.9。
+软阴影强度 0.68，Bias 0.045，NormalBias 0.22，QualitySettings.shadows = All，High，65 m，1 级联。
+Trilight，天光、水平、地面分别为 RGB 等量 0.62、0.54、0.40，环境强度 1。
+GradientSkybox，地平线 #B9C8D5，天顶 #607B98，云层 #E2E7ED，云量 0.76，线性强度 0.88。云层在地平线以下逐渐淡出。
+1280 × 720，垂直视角 58°，裁剪 0.08–150 m，相机相对玩家高度 1.63 m，HDR 与 MSAA 关闭，固定曝光。
+沿用审计原始移动和朝向。以下为运行时相机世界位置 XYZ 和四元数 XYZW，地形及胶囊贴地偏移计入世界 Y。
+01-campus-center.png  (-24.0000, 1.6700, -0.5000) (0.032619, -0.355307, 0.012408, 0.934098)
+02-b-lower.png  (-44.0000, 1.6700, 81.5000) (0.025955, -0.668093, 0.023330, 0.743259)
+03-g-back-connection.png  (186.5000, 1.6700, -139.5000) (-0.006773, 0.980391, -0.034236, -0.193946)
+04-i-fork.png  (-106.0000, 1.8200, -187.5000) (-0.001845, 0.997993, -0.034851, -0.052842)
+05-jr-link.png  (82.0360, 1.6195, -341.9775) (0.002838, 0.996082, -0.034784, 0.081261)
+06-tis-road.png  (-82.0000, 1.6700, -245.0000) (0.034873, -0.038950, 0.001360, 0.998632)
+
+复现命令（使用隔离副本，审计会覆盖该副本中的 62 张图和走测记录）
+Unity.exe -batchmode -force-d3d11 -projectPath "<副本>" -executeMethod OutdoorCampusAudit.Start -lookReference -daylightStage 4 -logFile "<副本>/day5.log"
+-lookReference 只复用验收相机参数和地面检查，不替换材质。
+62 个检查点，60 walked，2 pending，选用六点全部 walked。63 条相机记录（含出生点）与原材质对照运行一致。
+图片从本轮审计 check-<id>.jpg（JPEG 质量 84）按原分辨率转存 PNG。
+Unity 启动日志有 D3D shader create error 0x80070057，与前次对照一致。审计进程返回 0。
+Daylight 4 Soft 0.68 0.045 0.22 65m High Trilight RGBA(0.620, 0.620, 0.620, 1.000) RGBA(0.540, 0.540, 0.540, 1.000) RGBA(0.400, 0.400, 0.400, 1.000) clear=Skybox sky=Doomsday MUST/Sky/Gradient Skybox
+Look Play=True D ground=OK FOV=58 colorSpace=Linear path=Forward light=RGBA(1.000, 0.970, 0.900, 1.000) intensity=0.9 rotation=(50.00, 325.00, 0.00) shadows=Soft ambient=Trilight RGBA(0.620, 0.620, 0.620, 1.000)
+CampusSSAO active=True radius=0.75 strength=1.65 bias=0.012 depth=Depth size=1280x720 format=RGHalf
+
+SSAO | Built-in OnRenderImage + Graphics.Blit | 原分辨率 RGHalf 中间缓冲
+主线 Play 默认开启。F8 切换 CampusSSAO.active，Inspector 可调 intensity 0–3、radius 0.5–1 m。
+本次 radius=0.75 m，intensity=1.65，bias=0.012 m。25–45 m 渐隐，远处和天空不参与。
+每像素最多 16 次相机深度读取。中心和相邻 4 点以 LinearEyeDepth 重建位置及法线，选深度跳变较小的一侧求差分。11 个旋转半球样本投影回屏幕，按半径衰减。
+另对打包的遮蔽量和深度做横、纵各 7 点双边滤波，不再读相机深度。线性 RGB 乘以 1 − min(0.78, AO × intensity)，保留 alpha。
+对照验证：同一命令增加 -ssaoOff，日志报告 active=False。六个机位的 JPEG 解码后与 04-SkyFix 对应 PNG 逐像素一致，差异像素均为 0。未在交互窗口实按 F8。
+固定区域的 RGB 均值变化（8 位 sRGB，左上为原点，右下边界不含，单位 px，04-SkyFix → 05-SSAO）
+B 座前柱脚 [656,424]–[704,443] 123.0 → 118.1。左墙根 [394,408]–[492,423] 120.9 → 113.8。平坦路面 [460,540]–[700,620] 148.7 → 148.7。
+J/R 前景花盆下缘 [517,589]–[618,604] 83.5 → 68.0。旁侧平地 [206,550]–[380,700] 16.7 → 16.7。
+B 座后排柱脚 [560,380]–[607,400] 157.9 → 157.9，仍可见天空背景。屏幕空间缺少有效地面深度时，无法产生对应的接触阴影。
+未改动保存的几何、材质或场景。未做 GPU 帧时测量。

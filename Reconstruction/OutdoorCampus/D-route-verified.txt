@@ -1,0 +1,16 @@
+Paving faces 192 ramp faces 8
+Probe [[-80.48719005  22.49359759]] hit Y -0.0625 render Y -0.0625 uncovered m2 1.870206387240664e-06 visible gap m2 1.870206387240664e-06
+Probe [[-63.14544414  11.39420903]] hit Y -0.0625 render Y -0.0625 uncovered m2 1.424611475594876e-06 visible gap m2 1.424611475594876e-06
+Probe [[-47.65183676  -5.680711  ]] hit Y -0.042500000447034836 render Y -0.042500000447034836 uncovered m2 0.0 visible gap m2 0.0
+Probe [[-43.31985443  -1.13446625]] hit Y -0.042500000447034836 render Y -0.042500000447034836 uncovered m2 9.832880286300364e-08 visible gap m2 9.832880286300364e-08
+Probe [[ 40.48822935 -70.62005094]] hit Y -inf render Y 1.5511999663431197e-05 uncovered m2 0.0028139729892058176 visible gap m2 2.1309078338461278e-16
+Probe [[ 53.65332031 -78.5300293 ]] hit Y -inf render Y 0.15001599490642548 uncovered m2 0.0013013184070587158 visible gap m2 0.0
+xz 20215 misses 0 -> 0
+Adjacent center heights >8 cm 2 -> 0 max 0.02501551237219246
+grid 833033 misses 14952 -> 2
+before moves 3035 ungrounded 0 max horizontal error 2.05427732e-05
+Rocket peak frame dy 0.029755292599999997 max |foot-ground-skin| 0.149933747
+after moves 3035 ungrounded 0 max horizontal error 2.05427732e-05
+Rocket peak frame dy 0.0037727359999999988 max |foot-ground-skin| 0.003862655999999999
+Max paired XZ difference 0.0
+PASS

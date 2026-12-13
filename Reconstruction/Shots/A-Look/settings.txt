@@ -1,0 +1,57 @@
+A · 画风 | 2026-12-13 | ToonSurface 局部试挂
+
+范围
+只替换 5 个墙体渲染器和 2 个树木裁切渲染器。原场景、原材质、光照和审计脚本均未写回。
+使用隔离副本运行，副本首次打开时 Unity 自动导入副本中的 FBX。原工程中的 FBX 未动。
+在 Play 模式检查到 DRouteGround 已加载，铺装和碰撞坡网格均带有 “ + D route” 后缀。
+
+运行记录
+Unity 2022.3.62f3c1 | Built-in Forward | Direct3D11 | Linear | NVIDIA GeForce RTX 4060 Laptop GPU
+场景 Assets/OutdoorCampus/OutdoorCampus.unity
+试挂命令（仅在隔离副本执行，审计会覆盖副本的 Reconstruction/OutdoorCampus 下的同名记录）
+Unity.exe -batchmode -force-d3d11 -projectPath "<副本>" -executeMethod OutdoorCampusAudit.Start -lookTrial -logFile "<副本>/trial.log"
+对照运行将 -lookTrial 换成 -lookReference，使用同一相机设置与原材质。入口自行进入 Play 并退出。
+DRouteReview.Start 用于录制演示路线。此处使用输出 check-*.jpg 的 OutdoorCampusAudit.Start。
+两个审计进程均返回 0，各输出 62 张检查图。60 个点 walked，2 个 pending。所选六点均 walked。
+两次的 63 条相机记录（含出生点）相同，continuous-walk.json 的 SHA-256 相同。
+试挂与对照的测量结果仅用于判定局部差异，不代表全校画风已验收。
+
+画面
+1280 × 720 | 16:9 | 垂直视角 58° | 近远裁剪 0.08–150 m | 眼高为相对玩家的局部 Y 1.63 m
+沿用审计移动、落点和朝向。控制器贴地偏移与地形高度会使世界 Y 不同于 1.63。
+HDR 关 | MSAA 关 | 固定曝光，无自动曝光 | 无描边、调色、雨或雾后处理
+以下 PNG 从本轮 1280 × 720 的 check-<id>.jpg（Unity JPEG 质量 84）解码转存，保留原构图，非原生无损截图。
+各行依次为文件、世界位置 XYZ、旋转四元数 XYZW、相对同机位对照的变化像素比例。
+变化定义为两张 JPEG 解码后至少一个 RGB 通道的绝对差超过 15/255。
+
+01-campus-center.png     (-24.0000, 1.6700, -0.5000)      ( 0.032619, -0.355307,  0.012408,  0.934098)   30.08%
+02-b-lower.png           (-44.0000, 1.6700, 81.5000)      ( 0.025955, -0.668093,  0.023330,  0.743259)   35.26%
+03-g-back-connection.png (186.5000, 1.6700, -139.5000)    (-0.006773,  0.980391, -0.034236, -0.193946)   15.90%
+04-i-fork.png            (-106.0000, 1.8200, -187.5000)   (-0.001845,  0.997993, -0.034851, -0.052842)   11.36%
+05-jr-link.png           (82.0360, 1.6195, -341.9775)     ( 0.002838,  0.996082, -0.034784,  0.081261)    7.96%
+06-tis-road.png          (-82.0000, 1.6700, -245.0000)    ( 0.034873, -0.038950,  0.001360,  0.998632)    4.57%
+
+光照和着色
+Directional Light | RGB (1.000, 0.970, 0.900) | 强度 0.9 | 欧拉角 (50°, 325°, 0°) | Shadows=None
+Flat 环境光 RGB (0.650, 0.670, 0.690)。ToonSurface 固定暗档，不叠加环境光。
+_ShadowColor #1A1D24 | 墙体 _Color #4A4E55 | 植被 _Color #3D4A32 | _LightColor #B8B4A6
+_ShadeThreshold 0.25 | _LightThreshold 0.65 | 两次 step | 原贴图亮度影响 15% | 保留原 UV 缩放和偏移
+双面渲染 | Geometry 2000 | ZWrite On | 墙体 _Cutout=0 | 树木 _Cutout=1，_Cutoff=0.45
+墙体和树木的试挂实例只存在于内存，使用 HideAndDontSave。
+墙体渲染器及源材质
+  Group59874____            ___
+  Group810__Color_001_1     _Color_001_1
+  Group59268__Color_001_14  _Color_001_14
+  ___155_1____2             ___2
+  ___155_2____2             ___2
+树木渲染器及源材质
+  Group12465_California_Palm_Tree  California_Palm_Tree
+  Group12465_zWCtree_md            zWCtree_md
+
+验证与限制
+ShaderUtil 同步检查的 ForwardBase、ShadowCaster、DepthNormals 三个 Pass 均为 compiled=True。
+日志仍出现 D3D shader create error 0x80070057，D 工位也记录过同类错误。未见针对 ToonSurface 的编译报错。
+DepthNormals 为占位，当前未被调用。试挂图没有启用后处理。主光未投影，无法验证树影裁切。
+B 座柱廊的中间档与暗档明显。G 背侧树冠可见亮档及镂空。I 岔路、TIS 长楼只覆盖低层，仍有原绿色上层。
+在主光仰角 50° 下，严格竖直墙面的 NdotL 上限约 0.643，低于亮档门槛 0.65。
+本轮没有改阈值或主光。六图不能证明每栋建筑的墙面均出现三档。

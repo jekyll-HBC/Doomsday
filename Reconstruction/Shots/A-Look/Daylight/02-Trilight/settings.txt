@@ -1,0 +1,25 @@
+A · 真实感光照试验   2026-12-13   阶段 2/3    软阴影 + 三色天光
+
+Unity 2022.3.62f3c1 | Built-in Forward | Direct3D11 | Linear | Play Mode
+Assets/OutdoorCampus/OutdoorCampus.unity，隔离副本运行，DRouteGround 铺装和坡道已加载。
+原始校园材质，未启用 ToonSurface、描边、调色、雾或 SSAO。主方向光角度 50° / −35°，颜色 (1, 0.97, 0.9)，强度 0.9。
+软阴影强度 0.68，Bias 0.045，NormalBias 0.22，QualitySettings.shadows = All，High，65 m，1 级联。
+Trilight，天光、水平、地面分别为 RGB 等量 0.62、0.54、0.40，环境强度 1。
+原相机纯色背景 (0.66, 0.79, 0.89)。
+1280 × 720，垂直视角 58°，裁剪 0.08–150 m，相机相对玩家高度 1.63 m，HDR 与 MSAA 关闭，固定曝光。
+沿用审计原始移动和朝向。以下为运行时相机世界位置 XYZ 和四元数 XYZW，地形及胶囊贴地偏移计入世界 Y。
+01-campus-center.png  (-24.0000, 1.6700, -0.5000) (0.032619, -0.355307, 0.012408, 0.934098)
+02-b-lower.png  (-44.0000, 1.6700, 81.5000) (0.025955, -0.668093, 0.023330, 0.743259)
+03-g-back-connection.png  (186.5000, 1.6700, -139.5000) (-0.006773, 0.980391, -0.034236, -0.193946)
+04-i-fork.png  (-106.0000, 1.8200, -187.5000) (-0.001845, 0.997993, -0.034851, -0.052842)
+05-jr-link.png  (82.0360, 1.6195, -341.9775) (0.002838, 0.996082, -0.034784, 0.081261)
+06-tis-road.png  (-82.0000, 1.6700, -245.0000) (0.034873, -0.038950, 0.001360, 0.998632)
+
+复现命令（使用隔离副本，审计会覆盖该副本中的 62 张图和走测记录）
+Unity.exe -batchmode -force-d3d11 -projectPath "<副本>" -executeMethod OutdoorCampusAudit.Start -lookReference -daylightStage 2 -logFile "<副本>/day2.log"
+-lookReference 只复用验收相机参数和地面检查，不替换材质。普通主线 Play 默认启用全部三项。
+62 个检查点，60 walked，2 pending，选用六点全部 walked。63 条相机记录（含出生点）与原材质对照运行一致。
+图片从本轮审计 check-<id>.jpg（JPEG 质量 84）按原分辨率转存 PNG。
+Unity 启动日志有 D3D shader create error 0x80070057，与前次对照一致。审计进程返回 0。
+Daylight 2 Soft 0.68 0.045 0.22 65m High Trilight RGBA(0.620, 0.620, 0.620, 1.000) RGBA(0.540, 0.540, 0.540, 1.000) RGBA(0.400, 0.400, 0.400, 1.000) clear=SolidColor sky=Skybox/Procedural
+Look Play=True D ground=OK FOV=58 colorSpace=Linear path=Forward light=RGBA(1.000, 0.970, 0.900, 1.000) intensity=0.9 rotation=(50.00, 325.00, 0.00) shadows=Soft ambient=Trilight RGBA(0.620, 0.620, 0.620, 1.000)
