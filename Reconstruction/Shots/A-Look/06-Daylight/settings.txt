@@ -1,0 +1,32 @@
+A 工位 · 去绿后光照复验 | 2026-12-13 | Unity 2022.3.62f3c1 | Built-in Forward / D3D11
+场景 Assets/OutdoorCampus/OutdoorCampus.unity。隔离缓存副本 Play Mode，D 路线和 B 柱廊补面加载。B 默认 137 个渲染器绑定。
+固定六机位，原生 PNG，1280×720，Linear / sRGB，垂直视角 58°，近远裁剪 0.08–150 m，HDR 和 MSAA 关闭，固定曝光。
+世界位置 XYZ 和四元数 XYZW 取自原审计，包含相机相对玩家 1.63 m、地形和贴地偏移。
+01-campus-center.png   (-24.0000, 1.6700, -0.5000)   (0.032619, -0.355307, 0.012408, 0.934098)
+02-b-lower.png   (-44.0000, 1.6700, 81.5000)   (0.025955, -0.668093, 0.023330, 0.743259)
+03-g-back-connection.png   (186.5000, 1.6700, -139.5000)   (-0.006773, 0.980391, -0.034236, -0.193946)
+04-i-fork.png   (-106.0000, 1.8200, -187.5000)   (-0.001845, 0.997993, -0.034851, -0.052842)
+05-jr-link.png   (82.0360, 1.6195, -341.9775)   (0.002838, 0.996082, -0.034784, 0.081261)
+06-tis-road.png   (-82.0000, 1.6700, -245.0000)   (0.034873, -0.038950, 0.001360, 0.998632)
+
+主光角度 50° / −35°，RGB (1,0.97,0.90)，强度 0.9。软阴影 0.68，Bias 0.045，NormalBias 0.22，65 m，High，单级联。
+Trilight 天光、水平、地面分别为中性灰 0.62 / 0.54 / 0.40。GradientSkybox 强度 0.88，云量 0.76，颜色 #B9C8D5 / #607B98 / #E2E7ED。
+柱廊 B lower paving 只在本渲染器覆盖 _Color #A5A3A1。不改共享 FrontColor 及网格。
+SSAO 半径 0.75 m，强度 1.25，深度偏移 0.012 m，11 个半球样本，5 点重建法线，25–45 m 渐隐。F8 仅切换 SSAO。
+同机位检查过 1.05、1.25、1.40 和原 1.65。J/R 盆底 [517,589) 至 [618,604) 对比关闭时平均降幅依次为 9.44、11.40、12.92、15.55 个 8 位 RGB 码值。取 1.25 以保留接触阴影并减少暗边。
+B 柱廊受光地面取 x=763–914，y=385–423 的 RGB 各通道第 85 百分位，244/239/228 → 158/153/144。前方灰砖 x=511–831，y=474–507 的中位数为 158/153/144。
+相对本轮 NoContact，同一 B 座前柱脚 [656,424,704,443) 均值 133.71 → 129.35，后排 [560,380,607,400) 122.43 → 119.33，左墙根 [394,408,492,423) 129.47 → 123.92。J/R 盆底 82.99 → 71.59。
+天空检查沿用上一版的纯色背景取样，G 背侧第 5 至 95 百分位约 148–205，云层可见。保留原渐变和亮度。
+
+复现方式
+使用不含旧 Check 输出的隔离副本，按下列参数分别启动。所有命令都在 Play 模式自行退出。
+Unity.exe -batchmode -force-d3d11 -projectPath "<副本>" -executeMethod ALightReview.Start -daylightStage 4
+同一入口分别使用 -daylightStage 4 -clean、-lookReference、-lookReference -materialsOff 生成干净启动、跳过 A、跳过 A 且关闭 B 的独立对照。
+复验输出 Reconstruction/Shots/A-Look/Daylight/Check/ 下各组。Final 复制到本目录。NoContact 和 Clean 为同名子目录。
+Unity.exe -batchmode -force-d3d11 -projectPath "<副本>" -executeMethod OutdoorCampusAudit.Start -lookReference -daylightStage 4
+全程审计仍为 60 walked 和 2 pending，六个验收点均 walked。交付图使用上述固定相机原生 PNG，不经 JPEG。
+预览、最终、干净启动、两次独立绕过和全程审计共 6 个进程均返回 0。保留此前的 D3D 0x80070057 记录和基线 CS0618 警告，无新增编译错误。
+
+six-views.csv 按机位记录比较结果。可见外墙掩膜取自 B-Materials/WallMasks 中的白色像素，直接读取本轮 PNG 的 RGB 均值，通道极差为最大减最小。
+结构对照为 B-Materials/03-Surfaces。只计任一通道变化大于 2/255 的像素。仅补面比较和开关比较均按 RGB 逐像素精确相等检验。
+开关接口为 CampusDaylight.SetEnabled(!clean) 和 CampusMaterials.SetEnabled(!clean)。本轮只验证 A、B 与 D 地面同时工作的情况，全项目总控由合成阶段接入。

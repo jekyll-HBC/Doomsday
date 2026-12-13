@@ -6,7 +6,7 @@ public sealed class CampusSSAO : MonoBehaviour
 {
     public bool active = true;
     [Range(0.5f, 1f)] public float radius = 0.75f;
-    [Range(0f, 3f)] public float intensity = 1.65f;
+    [Range(0f, 3f)] public float intensity = 1.25f;
     const float Bias = 0.012f;
     Camera view;
     Material effect;

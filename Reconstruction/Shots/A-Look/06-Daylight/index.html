@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>澳科大校园 · 光照对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#141818;color:#f2f1ec;font:16px/1.5 "Microsoft YaHei",sans-serif;max-width:1340px;padding:22px}header,footer,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}h1{font-size:clamp(20px,3vw,32px);margin:4px 0}nav{justify-content:flex-start;margin:16px 0}button,select{background:#252c2c;color:inherit;font:inherit;border:1px solid #495454;border-radius:5px;padding:6px 12px;cursor:pointer}button[aria-pressed=true]{background:#b5dfcf;color:#14241e}a{color:#b5dfcf}figure{margin:0;aspect-ratio:16/9;position:relative;overflow:hidden;--split:50%}img{width:100%;position:absolute;inset:0}#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}#bar{position:absolute;left:var(--split);height:100%;width:2px;background:white;box-shadow:0 0 4px #222}#bar:after{content:"↔";position:absolute;top:49%;left:-17px;width:36px;text-align:center;border-radius:18px;background:white;color:#222;font:bold 22px/36px sans-serif}input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}figure:focus-within{outline:2px solid #b5dfcf}b{position:absolute;top:12px;padding:5px 10px;background:#121818d9;border-radius:3px;font-size:14px}#left{left:12px}#right{right:12px}small{color:#bbcac6}p{font-size:17px}footer{border-top:1px solid #35403e;padding:12px 0}
+</style>
+<header><div><small>DOOMSDAY MUST　 /　A 工位　 /　06</small><h1>校园光照与接触阴影</h1></div>
+<label>左侧对照　<select id="mode"><option value="../../B-Materials/03-Surfaces/">调参前 · B 材质</option><option value="NoContact/">仅关闭 SSAO</option><option value="Clean/">关闭 A 和 B</option></select></label></header>
+<nav id="views" aria-label="固定机位"></nav>
+<figure><img id="after" alt="本轮结果"><img id="before" alt="对照"><b id="left"></b><b id="right">本轮 · SSAO 1.25</b><div id="bar"></div><input type="range" value="50" aria-label="拖动分隔线对比"></figure>
+<p id="note"></p>
+<footer><small>拖动分隔线或使用方向键查看差异　·　1280 × 720　·　58°</small><span><a id="original">查看本轮原图</a>　<a href="settings.txt">参数</a>　<a href="six-views.csv">逐机位数据</a></span></footer>
+<script>
+const ids=["01-campus-center","02-b-lower","03-g-back-connection","04-i-fork","05-jr-link","06-tis-road"], notes=["近楼转角的暗竖缝略收窄，转角内侧的墙色更易辨认。六张中变化最小。","柱廊补面与前方灰砖亮度接近，斜向投影仍清晰，后排柱脚可见接触暗部。","弧形路缘下沿的暗带减弱，立面和沥青之间的高度差仍可辨认。","草地沿弯道与铺装交接处的黑边减弱，铺装侧缘和草色分开。","前景花盆底部和长椅交接处保留软阴影，盆身下缘的灰色细节更清楚。","右下方路缘与车道交界的暗线减轻，路缘侧面保留厚度。"];
+const byId=id=>document.getElementById(id), select=byId('mode'), slider=document.querySelector('input');
+let current=1;
+function show(i){
+ current=i;
+ const file=ids[i]+'.png';
+ byId('after').src=file;
+ byId('original').href=file;
+ byId('before').src=select.value+file;
+ byId('left').textContent=select.selectedOptions[0].text;
+ byId('note').textContent=notes[i];
+ document.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-pressed',i===k));
+}
+['01 校园中心','02 B 座柱廊','03 G 背侧','04 I 岔路','05 J/R 连廊','06 TIS 外路'].forEach((title,i)=>{
+ const btn=document.createElement('button');btn.textContent=title;btn.onclick=()=>show(i);byId('views').append(btn);
+});
+select.onchange=()=>show(current);
+slider.oninput=()=>document.querySelector('figure').style.setProperty('--split',slider.value+'%');
+show(1);
+</script>
+</html>

@@ -4,14 +4,25 @@ using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
 // Only the active OutdoorCampus scene owns the runtime lighting override.
-internal static class CampusDaylight
+public static class CampusDaylight
 {
     const string Campus = "Assets/OutdoorCampus/OutdoorCampus.unity";
     static Action restore;
+    static Action<bool> switchLook;
+    public static bool Enabled { get; private set; }
+
+    // Same contract as CampusMaterials. The shared clean control can switch each layer independently.
+    public static void SetEnabled(bool enabled)
+    {
+        if (Enabled == enabled) return;
+        Enabled = enabled;
+        switchLook?.Invoke(enabled);
+    }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Start()
     {
+        Enabled = Array.IndexOf(Environment.GetCommandLineArgs(), "-clean") < 0;
         SceneManager.activeSceneChanged -= ChangeScene;
         SceneManager.activeSceneChanged += ChangeScene;
 #if UNITY_EDITOR
@@ -35,6 +46,7 @@ internal static class CampusDaylight
     {
         restore?.Invoke();
         restore = null;
+        switchLook = null;
         if (!active.IsValid() || active.path != Campus) return;
 
         int stage = 4;
@@ -70,13 +82,37 @@ internal static class CampusDaylight
         var flags = camera.clearFlags;
         Material skybox = null;
         CampusSSAO contact = null;
-        restore = () =>
+        MeshRenderer paving = null;
+        MaterialPropertyBlock saved = null;
+        bool tinted = false;
+
+        // D installs its mesh at runtime. Resolve it on first render, after all load callbacks.
+        void TintPaving(Camera current)
         {
-            if (contact)
+            if (current != camera || !Enabled || tinted) return;
+            var host = GameObject.Find("Collision extracted from visible SketchUp faces");
+            if (!host || !host.TryGetComponent<MeshFilter>(out var filter) || !filter.sharedMesh ||
+                filter.sharedMesh.name != "B lower paving" || !host.TryGetComponent(out paving)) return;
+            saved = new MaterialPropertyBlock();
+            paving.GetPropertyBlock(saved);
+            var block = new MaterialPropertyBlock();
+            paving.GetPropertyBlock(block);
+            // Match the lit grey pavers at the edge of the patch. Leave shared FrontColor untouched.
+            block.SetColor("_Color", new Color32(165, 163, 161, 255));
+            paving.SetPropertyBlock(block);
+            tinted = true;
+            Camera.onPreCull -= TintPaving;
+        }
+
+        void ResetLighting()
+        {
+            Camera.onPreCull -= TintPaving;
+            if (tinted && paving)
             {
-                contact.enabled = false;
-                UnityEngine.Object.Destroy(contact);
+                paving.SetPropertyBlock(saved.isEmpty ? null : saved);
+                tinted = false;
             }
+            if (contact) contact.enabled = false;
             QualitySettings.shadows = quality;
             QualitySettings.shadowResolution = resolution;
             QualitySettings.shadowDistance = distance;
@@ -96,28 +132,9 @@ internal static class CampusDaylight
                 RenderSettings.ambientGroundColor = ground;
                 RenderSettings.skybox = oldSkybox;
             }
-            if (skybox) UnityEngine.Object.Destroy(skybox);
-        };
-
-        // 1. ReferenceDaylight shadow settings. Keep the original sun direction, tint and intensity.
-        QualitySettings.shadows = ShadowQuality.All;
-        QualitySettings.shadowDistance = 65f;
-        QualitySettings.shadowResolution = ShadowResolution.High;
-        sun.shadows = LightShadows.Soft;
-        sun.shadowStrength = 0.68f;
-        sun.shadowBias = 0.045f;
-        sun.shadowNormalBias = 0.22f;
-
-        // 2. Match BaselineCapture.Neutral without changing the reflection or fog settings.
-        if (stage >= 2)
-        {
-            RenderSettings.ambientMode = AmbientMode.Trilight;
-            RenderSettings.ambientSkyColor = new Color(0.62f, 0.62f, 0.62f);
-            RenderSettings.ambientEquatorColor = new Color(0.54f, 0.54f, 0.54f);
-            RenderSettings.ambientGroundColor = new Color(0.40f, 0.40f, 0.40f);
         }
 
-        // 3. A transient sky material keeps the shader in builds without a saved .mat.
+        // A transient sky material keeps the shader in builds without a saved .mat.
         if (stage >= 3)
         {
             var shader = Resources.Load<Shader>("GradientSkybox");
@@ -127,11 +144,9 @@ internal static class CampusDaylight
                 return;
             }
             skybox = new Material(shader) { hideFlags = HideFlags.HideAndDontSave };
-            RenderSettings.skybox = skybox;
-            camera.clearFlags = CameraClearFlags.Skybox;
         }
 
-        // 4. Attach only to the player camera. Earlier audit stages remain independent.
+        // Attach only to the player camera. Earlier audit stages remain independent.
         if (stage >= 4 && !camera.TryGetComponent<CampusSSAO>(out _))
         {
             contact = camera.gameObject.AddComponent<CampusSSAO>();
@@ -141,6 +156,39 @@ internal static class CampusDaylight
                 contact.active = false;
 #endif
         }
+
+        switchLook = enabled =>
+        {
+            if (!enabled) { ResetLighting(); return; }
+            QualitySettings.shadows = ShadowQuality.All;
+            QualitySettings.shadowDistance = 65f;
+            QualitySettings.shadowResolution = ShadowResolution.High;
+            sun.shadows = LightShadows.Soft;
+            sun.shadowStrength = 0.68f;
+            sun.shadowBias = 0.045f;
+            sun.shadowNormalBias = 0.22f;
+            if (stage >= 2)
+            {
+                RenderSettings.ambientMode = AmbientMode.Trilight;
+                RenderSettings.ambientSkyColor = new Color(0.62f, 0.62f, 0.62f);
+                RenderSettings.ambientEquatorColor = new Color(0.54f, 0.54f, 0.54f);
+                RenderSettings.ambientGroundColor = new Color(0.40f, 0.40f, 0.40f);
+            }
+            if (skybox)
+            {
+                RenderSettings.skybox = skybox;
+                camera.clearFlags = CameraClearFlags.Skybox;
+            }
+            if (contact) contact.enabled = true;
+            if (stage >= 4) Camera.onPreCull += TintPaving;
+        };
+        restore = () =>
+        {
+            ResetLighting();
+            if (contact) UnityEngine.Object.Destroy(contact);
+            if (skybox) UnityEngine.Object.Destroy(skybox);
+        };
+        switchLook(Enabled);
 
 #if UNITY_EDITOR
         if (index >= 0)
