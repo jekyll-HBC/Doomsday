@@ -26,7 +26,7 @@ public static class TextureScaleReview
     };
 
     // Original-material Daylight/03-Sky camera world poses, including ground offsets.
-    static readonly (string name, Vector3 position, Quaternion rotation)[] Views =
+    internal static readonly (string name, Vector3 position, Quaternion rotation)[] Views =
     {
         ("01-campus-center",new Vector3(-24,1.67f,-.5f),new Quaternion(.032619f,-.355307f,.012408f,.934098f)),
         ("02-b-lower",new Vector3(-44,1.67f,81.5f),new Quaternion(.025955f,-.668093f,.02333f,.743259f)),
@@ -128,7 +128,7 @@ public static class TextureScaleReview
         return (Quantile(.5),1-valid/total,Quantile(.1),Quantile(.9));
     }
 
-    static void Apply(StringBuilder report, List<(MeshRenderer r, Material original, Material copy)> edits)
+    internal static void Apply(StringBuilder report, List<(MeshRenderer r, Material original, Material copy)> edits)
     {
         var root=GameObject.Find("SketchUp visuals");
         if (!root) throw new InvalidDataException("No visual root");

@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B 材质 · 六机位验收</title>
+<style>
+*{box-sizing:border-box}body{background:#131b20;color:#eaece8;font:15px/1.65 "Microsoft YaHei",sans-serif;margin:0}main{max-width:1280px;padding:20px 24px 42px;margin:auto}header,nav,footer,.filters{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1{font-size:clamp(22px,3vw,30px);margin:4px 0}small,a{color:#9ed9c1}small{letter-spacing:2px}button,select{padding:7px 12px;font:inherit;color:#d5dedf;background:#243038;border:1px solid #405058;border-radius:5px;cursor:pointer}button:hover,button.on{background:#acf0d1;color:#10221e}nav{margin:16px 0}nav button{flex:auto}figure{position:relative;margin:12px 0;aspect-ratio:16/9;overflow:hidden;background:#202d33}img{position:absolute;inset:0;width:100%;height:100%}#divider{position:absolute;height:100%;border-left:2px solid #fff;left:50%;pointer-events:none}#divider b{position:absolute;top:50%;transform:translate(-50%,-50%);background:#111d22df;border:1px solid white;padding:6px 10px;border-radius:50%}input{position:absolute;inset:0;margin:0;opacity:0;width:100%;height:100%;cursor:ew-resize}#caption{font-size:17px}#metrics{color:#abc0c4}a{text-underline-offset:4px}footer{margin-top:22px;border-top:1px solid #354950;padding-top:15px;justify-content:flex-start;gap:22px}.filters{font-size:14px}label{color:#abc0c4} @media(max-width:680px){main{padding:12px}select,button{padding:5px;font-size:13px}}
+</style><main>
+<header><div><small>DOOMSDAY MUST　 /　B · 材质</small><h1>六机位材质验收</h1></div><span>外墙最大通道差 5.30　·　关闭后 0 像素差异</span></header>
+<nav id="cams"></nav>
+<div class="filters"><label>左侧 <select id="a"></select></label><span>拖动分界线对照同一机位</span><label>右侧 <select id="b"></select></label></div>
+<figure><img id="right" alt="右侧阶段"><img id="left" alt="左侧阶段"><div id="divider"><b>↔</b></div><input aria-label="左右对照比例" type="range" min="0" max="100" value="45" id="pos"></figure>
+<div id="caption"></div><div id="metrics"></div>
+<footer><a id="full">查看最终原图</a><a id="mask">墙面测量范围</a><a href="03-Surfaces/settings.txt">参数</a><a href="six-views.csv">六机位数据</a><a href="mixed-uv.csv">25 组混合 UV</a><a href="交付.md">交付自述</a></footer>
+</main><script>
+const data=[["01-campus-center.png", 325874, 92.763, 149.445, 100.136, 113.233, 115.008, 109.71, 5.298, 50.033, 29.107, 3.907, 62.043, 33.014, 0, "教学楼外墙去绿，近处转角能看出铺装板缝，路面颗粒更清楚。"], ["02-b-lower.png", 266741, 80.111, 131.355, 85.74, 101.584, 100.177, 97.272, 4.312, 24.313, 34.412, 33.785, 68.213, 68.196, 0, "窗框、柱列和墙身恢复灰色，前景出现错缝铺板。柱廊下 D 补面仍偏白，留给 A 对齐。"], ["03-g-back-connection.png", 120723, 91.08, 93.954, 89.13, 91.958, 91.376, 90.277, 1.681, 26.073, 0.0, 13.71, 39.784, 13.71, 0, "左侧高墙出现混凝土分缝，路缘与路面纹理可分。此处去绿单步没有可见变化。"], ["04-i-fork.png", 188466, 67.334, 105.1, 73.02, 79.299, 78.973, 78.391, 0.908, 34.705, 16.502, 0.352, 39.531, 16.854, 0, "右侧长楼的层间墙带显出灰色纹理，与暗窗带分离。左侧原有树片和悬空薄面未改。"], ["05-jr-link.png", 162891, 99.515, 98.139, 97.248, 99.515, 98.139, 97.248, 2.267, 32.94, 0.0, 0.712, 33.652, 0.712, 0, "树池外壁与碎石颗粒尺度变化，远端连接结构出现局部铺装纹理。此处去绿单步没有可见变化。"], ["06-tis-road.png", 83270, 93.544, 131.783, 95.234, 105.926, 104.375, 100.89, 5.036, 32.07, 6.182, 2.884, 36.761, 9.067, 0, "左侧近楼和远处宿舍一起去绿，近景路面与路缘分缝更清楚。"]], dirs=["00-Original", "01-Persisted", "02-Neutral", "03-Surfaces", "04-Off"], el=id=>document.getElementById(id);
+let current=1;
+['a','b'].forEach(id=>{el(id).innerHTML=['原始材质','写回尺度','全局去绿','补槽完成','关闭 B'].map((x,i)=>'<option value="'+i+'">'+x+'</option>').join('');el(id).onchange=()=>show(current)});
+el('b').value=3;
+function show(i){
+ current=i;const row=data[i],name=row[0];
+ el('cams').innerHTML=['01 校园中心','02 B 座柱廊','03 G 座背面','04 I 座岔路','05 J/R 连廊','06 TIS 道路'].map((x,k)=>'<button class="'+(k===i?'on':'')+'" onclick="show('+k+')">'+x+'</button>').join('');
+ el('left').src=dirs[el('a').value]+'/'+name;el('right').src=dirs[el('b').value]+'/'+name;
+ el('caption').textContent=row.at(-1);
+ el('metrics').textContent='最终墙面 RGB 均值 '+row.slice(5,8).map(v=>v.toFixed(1)).join(' / ')+'　·　通道差 '+row[8].toFixed(2)+'　·　墙面样本 '+row[1].toLocaleString()+' px　·　原始至最终变化 '+row[12].toFixed(2)+'%';
+ el('full').href=dirs[3]+'/'+name;el('mask').href='WallMasks/'+name
+}
+el('pos').oninput=()=>{el('left').style.clipPath='inset(0 '+(100-el('pos').value)+'% 0 0)';el('divider').style.left=el('pos').value+'%'};
+show(1);el('pos').oninput()
+</script></html>

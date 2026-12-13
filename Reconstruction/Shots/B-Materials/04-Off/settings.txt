@@ -1,0 +1,12 @@
+B 材质 / 04-Off / 调用 CampusMaterials.SetEnabled(false)，核对与 00-Original 的像素及原材质引用。
+Unity 2022.3.62f3c1 Built-in Direct3D11 Linear / sRGB，固定曝光，1280×720，58°，裁剪 0.08–150 m，眼高 1.63 m 计入地形与贴地偏移，HDR/MSAA 关。
+命令 Unity.exe -batchmode -force-d3d11 -projectPath <隔离工程> -executeMethod CampusMaterialAudit.Start -daylightStage 4
+Sun (50.00, 325.00, 0.00) RGBA(1.000, 0.970, 0.900, 1.000) 强度 0.9，Soft 0.68 Bias 0.045 NormalBias 0.22 65 m，High 级联 1。
+Trilight RGBA(0.620, 0.620, 0.620, 1.000) / RGBA(0.540, 0.540, 0.540, 1.000) / RGBA(0.400, 0.400, 0.400, 1.000)，Doomsday MUST/Sky/Gradient Skybox，SSAO 0.75 m 强度 1.65。D 路线与 B 柱廊补面已加载。
+完整参数见 ../tiling.txt。各相机沿用 A-Look 实测世界位置 XYZ 和旋转 XYZW。
+01-campus-center.png   (-24.0000, 1.6700, -0.5000)   (0.032619, -0.355307, 0.012408, 0.934098)
+02-b-lower.png   (-44.0000, 1.6700, 81.5000)   (0.025955, -0.668093, 0.023330, 0.743259)
+03-g-back-connection.png   (186.5000, 1.6700, -139.5000)   (-0.006773, 0.980391, -0.034236, -0.193946)
+04-i-fork.png   (-106.0000, 1.8200, -187.5000)   (-0.001845, 0.997993, -0.034851, -0.052842)
+05-jr-link.png   (82.0360, 1.6195, -341.9775)   (0.002838, 0.996082, -0.034784, 0.081261)
+06-tis-road.png   (-82.0000, 1.6700, -245.0000)   (0.034873, -0.038950, 0.001360, 0.998632)
